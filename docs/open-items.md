@@ -144,12 +144,32 @@ on RUNLED. On the two link LEDs the 10k pull-down sits in series with the LED wh
 high-Z, giving about 130 uA of leakage — a possible faint glow. The EVB accepts this; raise
 the pull-down or drop the LED if it is visible.
 
-**Confirm the crystal before fabrication.** `Y3` is specified only as 25 MHz with 18 pF load
-caps copied from the EVB. Table 18-12 requires, for EtherCAT, **+/-15 ppm at 25 C and +/-15 ppm
-over temperature** in a +/-25 ppm total budget — far tighter than the +/-40 ppm plain Ethernet
-allows, and tighter than most commodity 2520 parts. Load caps follow the chosen crystal's CL
-(the chip accepts CL up to 18 pF; its own OSCI/OSCO pin capacitance is 3 pF typ), so
-`C81`/`C82` must be recomputed once the part is picked.
+**Crystal and load caps — settled 2026-11-29, one caveat left.** `Y3` is
+`ABM8-25.000MHZ-10-D1G-T` (Abracon, CL 10 pF, C0 3.0 pF max, R1 50 ohm, 3.2x2.5 mm,
+Digikey 535-13468-1-ND). `C81`/`C82` are 15 pF C0G 50V 0402, Murata
+`GRM1555C1H150JA01D`, Digikey 490-5888-1-ND.
+
+Sizing per Table 18-12 Note 35, which requires pin *and* PCB capacitance to be counted:
+`CL = (C_ext + C_pin + C_pcb) / 2` with `C_pin` 3 pF typ on both OSCI and OSCO and
+`C_pcb` about 1.5 pF for short traces gives `C_ext = 15.5 pF`, so 15 pF. The crystal then
+sees ~9.75 pF, about -4 ppm. The previous 18 pF caps made it see ~11.25 pF, roughly
++17 ppm — two thirds of the +/-25 ppm EtherCAT budget spent on a wrong capacitor.
+
+Note 32's drive-reduction conditions are now all **confirmed against datasheets**, not
+assumed: C0 3.0 pF <= 5 pF, CL 10 pF <= 12 pF, R1 50 ohm <= 80 ohm. `R36` = 499R is valid.
+
+**Still open — two margin problems, neither fixed by the above.**
+
+*No drive margin.* Note 32 reduces the LAN9252's minimum drive to 100 uW, which is exactly
+the ABM8's 100 uW **maximum**. Minimum equals maximum. Too little drive shows as slow
+startup or failure to oscillate when cold — a fault that passes on a warm bench and fails
+at -40 C. Measure drive level on first silicon across temperature.
+
+*The ppm budget has no headroom.* Note 30 wants tolerance plus stability near +/-15 ppm to
+meet the +/-25 ppm total. This crystal is +/-10 ppm tolerance plus +/-15 ppm stability =
++/-25 ppm, plus +/-2 ppm first-year aging, before the load caps contribute anything. The
++/-5% caps add about +/-5.6 ppm; `GRM1555C1H150GA01D` is the +/-2% version of the same
+part and would roughly halve that. Worth measuring actual frequency on first boards.
 
 **Signal integrity of the 5-pin connector.** 100BASE-TX needs ~100 ohm differential. Discrete
 pre-crimped leads laid side by side are not a twisted pair. Specify twisted pair crimped into
@@ -356,6 +376,58 @@ Note the position loop then resolves to ABN counts, not encoder bits.
 
 ---
 
+## Power-symbol lib_id trap — read before "Update Symbols from Library"
+
+KiCad derives a power symbol's net from its **Value** field, not its `lib_id`. A symbol
+copied from another rail and re-valued therefore works, while its `lib_id` still names the
+old rail. Eight such symbols have been found on this project in two batches (2026-11-29):
+
+| sheet | ref | lib_id said | Value says | actually feeds |
+|---|---|---|---|---|
+| CM4_GPIO | `#PWR021` | +3.3V | +5V | J8 5V decoupling |
+| PSUs | `#PWR07` | +5V | +3.3V | R18 pull-up, U7 PGOOD |
+| PSUs | `#PWR08` | +5V | +3.3V | R17 pull-up, U13 ST |
+| RTC | `#PWR09` | +5V | +3.3V | U20 MCP7940N VCC |
+| RTC | `#PWR022` | +5V | +3.3V | U14 VCC / C22 |
+| CM4_GPIO | `#PWR0333` | +3.3V | +5V | was also unannotated (`#PWR`) |
+| PSUs | `#PWR065` | +3.3V | +5V | **the +5V rail itself** |
+| PSUs | `#PWR066` | +3.3V | +5V | |
+
+All are corrected. The danger is specific: **Tools → Update Symbols from Library** can
+rewrite Value from the library default. Before the fix that would have moved the
+MCP7940N's VCC and two open-drain pull-ups from 3.3 V to 5 V — and the MCP7940N runs on
+1.8–5.5 V, so it would not have failed loudly, it would just have put a 5 V part on a
+3.3 V I2C bus — and reverted `#PWR065`, re-severing the 5 V rail and shorting 5 V to 3.3 V.
+
+Re-run this check after any bulk symbol operation:
+
+```
+python3 - <<'EOF'
+import sys,glob; sys.path.insert(0,'tools')
+from kisexp import parse, walk
+for f in sorted(glob.glob('*.kicad_sch')):
+    r=parse(open(f).read())
+    for n in walk(r):
+        if not(isinstance(n,list) and n and str(n[0])=='symbol'): continue
+        if not any(isinstance(c,list) and str(c[0])=='uuid' for c in n): continue
+        lid=ref=val=''
+        for c in n:
+            if isinstance(c,list) and str(c[0])=='lib_id': lid=str(c[1]).strip('"')
+            if isinstance(c,list) and str(c[0])=='property':
+                nm=str(c[1]).strip('"')
+                if nm=='Reference': ref=str(c[2]).strip('"')
+                if nm=='Value': val=str(c[2]).strip('"')
+        if lid.startswith('power:') and val!='PWR' and lid.split(':',1)[1]!=val:
+            print(f, ref, lid, val)
+EOF
+```
+
+**Cached library symbols are per-file.** `PSUs` and `RTC` cached neither `power:+3.3V` nor
+`power:PWR_FLAG`; a flag placed without its cached definition cannot resolve its own pin
+(ERC shows `Pin 1 [???, ?]`) and silently fails to connect. Copy the definition in from a
+sheet that has it before changing a `lib_id` or placing a new power symbol type.
+
+
 ## Open decisions
 
 **Current limiting on the 3.3 V going out to the FFC.** U12 (RT9742SNGV) was removed: the
@@ -445,3 +517,16 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 - J20 (30-way FFC) replaced by J21 (FH12-24S-0.5SH(55))
 - TMC8100 symbol and footprint added to the project library; part not yet placed
 - Watchdog pet line buffered (U8) with R69 pull-up and D3/R11 heartbeat LED
+- VBUS connected end to end - J5's four USB-C VBUS pins now reach U13 pin 2 (TPS2121 IN2)
+  through C40/D7/R30. The board previously could not be powered over USB-C at all; only J4
+  worked, and the USB-C VBUS pins fed nothing but R15, a 900k sense resistor into VBUS_DET
+- PGOOD_3V3 routed from U7 pin 3 to U11 pin 10 (PCA9538 IO7)
+- R72 (0R, DNP) inserted between the CM4's +3.3v outputs (Module1 84/86) and the board
+  +3.3V rail, removing the power-output conflict against U7's VOUT
+- C81/C82 18 pF -> 15 pF to match the ABM8's 10 pF CL; Note 32's three conditions confirmed
+- Nine PWR_FLAGs added (ethercat x4, PSUs x4, RTC x1); ERC errors 49 -> 9
+- D4 (BAT54J on U13's GND pin) verified as TI's documented reverse-polarity configuration
+  (TPS2121 datasheet sec 10.6), not a wiring error. Note the datasheet's caveat: the OV/PR
+  control-pin thresholds are referenced to system ground and must be recalculated for the
+  diode's forward drop, and a resistor in parallel with D4 would reduce it
+
