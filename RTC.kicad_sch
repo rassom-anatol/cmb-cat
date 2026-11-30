@@ -3701,7 +3701,7 @@
 			)
 		)
 		(property "Value" "SM02B-GHS-TB"
-			(at 26.67 48.2599 0)
+			(at 36.322 51.308 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

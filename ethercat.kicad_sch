@@ -17586,7 +17586,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 35.94 20.19 0)
+			(at 33.02 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18206,7 +18206,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 71.5 20.19 0)
+			(at 68.58 14.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19214,7 +19214,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 104.52 20.19 0)
+			(at 101.6 14.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

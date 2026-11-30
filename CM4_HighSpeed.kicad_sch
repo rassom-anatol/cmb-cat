@@ -7668,16 +7668,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 30.48) (xy 157.48 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8112e8a2-149f-4cc3-9c21-8123fdbbc39e")
-	)
-	(wire
-		(pts
 			(xy 31.75 129.54) (xy 34.29 129.54)
 		)
 		(stroke
@@ -8366,16 +8356,6 @@
 		)
 		(uuid "918924f2-2509-4c74-aa56-7b7d67878946")
 	)
-	(label "+3.3V"
-		(at 156.21 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "93ada4b5-ff87-41fc-9786-09f3948ac823")
-	)
 	(label "USBD_P"
 		(at 234.95 59.69 0)
 		(effects
@@ -8455,17 +8435,6 @@
 			(justify right bottom)
 		)
 		(uuid "f9e0e8b5-9944-400a-b0f8-b343f4013948")
-	)
-	(hierarchical_label "+3.3V"
-		(shape input)
-		(at 146.05 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "033eed2f-ea3d-4882-9469-1f4a160df39f")
 	)
 	(hierarchical_label "SDA0"
 		(shape input)
