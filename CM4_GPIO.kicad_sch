@@ -12666,6 +12666,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 26.67) (xy 243.84 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0724edbb-34f1-460c-8806-2cbee2f9f29b")
+	)
+	(wire
+		(pts
 			(xy 356.87 161.29) (xy 383.54 161.29)
 		)
 		(stroke
@@ -15156,6 +15166,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 26.67) (xy 256.54 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d65f4cf5-6c46-4c3a-85d9-8b83ac5b6cb4")
+	)
+	(wire
+		(pts
 			(xy 378.46 158.75) (xy 383.54 158.75)
 		)
 		(stroke
@@ -15253,6 +15273,16 @@
 			(type solid)
 		)
 		(uuid "db1d86f8-72fb-46e1-b5d4-5ccc8fef3695")
+	)
+	(wire
+		(pts
+			(xy 260.35 29.21) (xy 256.54 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbd73ee5-19c2-40b9-9991-03095c032930")
 	)
 	(wire
 		(pts
@@ -22687,7 +22717,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 26.67 270)
+		(at 260.35 26.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22698,7 +22728,7 @@
 		(fields_autoplaced yes)
 		(uuid "421e80ee-7729-4c1c-87cf-c21274f529aa")
 		(property "Reference" "#PWR012"
-			(at 252.73 26.67 0)
+			(at 256.54 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22709,7 +22739,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.35 26.6699 90)
+			(at 264.16 26.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22720,7 +22750,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 26.67 0)
+			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22731,7 +22761,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 26.67 0)
+			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22742,7 +22772,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 256.54 26.67 0)
+			(at 260.35 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23704,7 +23734,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 243.84 26.67 90)
+		(at 240.03 26.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23715,7 +23745,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ffe36c1-bb91-4929-8da4-b2ec81776c02")
 		(property "Reference" "#PWR016"
-			(at 247.65 26.67 0)
+			(at 243.84 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23726,7 +23756,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 240.03 26.6699 90)
+			(at 236.22 26.6699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23737,7 +23767,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 26.67 0)
+			(at 240.03 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23748,7 +23778,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 26.67 0)
+			(at 240.03 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23759,7 +23789,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 243.84 26.67 0)
+			(at 240.03 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27054,7 +27084,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 29.21 270)
+		(at 260.35 29.21 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27065,7 +27095,7 @@
 		(fields_autoplaced yes)
 		(uuid "9f24c69c-12a6-4000-b2bd-0fe5938978c9")
 		(property "Reference" "#PWR015"
-			(at 252.73 29.21 0)
+			(at 256.54 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27076,7 +27106,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 260.35 29.2099 90)
+			(at 264.16 29.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27087,7 +27117,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 29.21 0)
+			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27098,7 +27128,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 29.21 0)
+			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27109,7 +27139,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 256.54 29.21 0)
+			(at 260.35 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
