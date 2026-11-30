@@ -23313,7 +23313,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
+		(lib_id "power:+5V")
 		(at 111.76 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -23324,7 +23324,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c6a4096-4206-4513-92b9-d199e78fc64a")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR0333"
 			(at 111.76 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -23384,7 +23384,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff706a"
-					(reference "#PWR")
+					(reference "#PWR0333")
 					(unit 1)
 				)
 			)
