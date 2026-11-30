@@ -20968,7 +20968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
+		(lib_id "power:+5V")
 		(at 289.56 50.8 0)
 		(unit 1)
 		(body_style 1)
