@@ -2380,6 +2380,12 @@
 		(uuid "01c991b2-5906-4ea1-81be-24aa432786c3")
 	)
 	(junction
+		(at 261.62 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cdf119d-e6cb-469d-9ac3-33d4a76551bb")
+	)
+	(junction
 		(at 238.76 34.29)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -2542,7 +2548,7 @@
 		(uuid "9e9e75d1-f637-4200-87d4-e8da26152903")
 	)
 	(junction
-		(at 138.43 76.2)
+		(at 138.43 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a767f25f-3f93-4ef8-ae01-a975528c169e")
@@ -2614,22 +2620,10 @@
 		(uuid "eaffc25a-659d-47e3-9348-d791a23c7c11")
 	)
 	(junction
-		(at 50.8 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef76d194-10fb-4048-b257-cc58d3d5463e")
-	)
-	(junction
 		(at 163.957 170.18)
 		(diameter 1.016)
 		(color 0 0 0 0)
 		(uuid "f6e3331e-7bf9-4805-8db4-e343a2ea37dd")
-	)
-	(junction
-		(at 80.01 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f972d492-02cd-4563-8c3f-2068dbeefae5")
 	)
 	(wire
 		(pts
@@ -2793,7 +2787,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 26.67) (xy 80.01 31.75)
+			(xy 78.74 27.94) (xy 78.74 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3153,7 +3147,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 76.2) (xy 138.43 76.2)
+			(xy 139.7 74.93) (xy 138.43 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3230,16 +3224,6 @@
 			(type solid)
 		)
 		(uuid "8f924a0b-9c10-448f-ac98-87a06415d456")
-	)
-	(wire
-		(pts
-			(xy 138.43 74.93) (xy 138.43 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ff68424-ee1c-49f8-a778-8343e43d1408")
 	)
 	(wire
 		(pts
@@ -3483,7 +3467,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 73.66) (xy 50.8 78.74)
+			(xy 49.53 76.2) (xy 49.53 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3530,6 +3514,16 @@
 			(type default)
 		)
 		(uuid "bf1c499c-e50a-40d9-9332-f789e5b44dd1")
+	)
+	(wire
+		(pts
+			(xy 138.43 74.93) (xy 138.43 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf5c2cd1-d807-4766-ac17-f8fe9d20d40b")
 	)
 	(wire
 		(pts
@@ -5902,7 +5896,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 133.35 76.2 90)
+		(at 139.7 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5912,7 +5906,7 @@
 		(dnp no)
 		(uuid "3b5a5358-5701-42d6-8005-266eca7399ef")
 		(property "Reference" "#FLG03"
-			(at 133.35 73.28 0)
+			(at 139.7 77.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5923,7 +5917,7 @@
 			)
 		)
 		(property "Value" "PWR"
-			(at 133.35 79.12 90)
+			(at 139.7 72.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5934,7 +5928,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 76.2 0)
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5945,7 +5939,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 76.2 0)
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5956,7 +5950,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 76.2 0)
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6205,6 +6199,84 @@
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
 					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 261.62 34.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "441c0f20-353e-4d41-9dff-686f663e1b44")
+		(property "Reference" "#FLG011"
+			(at 264.54 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR"
+			(at 258.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.62 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ed0a63d-84e5-440a-af21-54889da8f65c")
+		)
+		(instances
+			(project "cmb-cat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
+					(reference "#FLG011")
 					(unit 1)
 				)
 			)
@@ -7132,7 +7204,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 50.8 73.66 0)
+		(at 49.53 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7142,7 +7214,7 @@
 		(dnp no)
 		(uuid "5b575ebc-513c-4d61-b572-18390511d845")
 		(property "Reference" "#FLG02"
-			(at 50.8 70.74 0)
+			(at 49.53 73.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7153,7 +7225,7 @@
 			)
 		)
 		(property "Value" "PWR"
-			(at 50.8 76.58 0)
+			(at 49.53 79.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7164,7 +7236,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 73.66 0)
+			(at 49.53 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,7 +7247,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 73.66 0)
+			(at 49.53 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7186,7 +7258,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 73.66 0)
+			(at 49.53 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9721,7 +9793,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 80.01 26.67 0)
+		(at 78.74 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9731,7 +9803,7 @@
 		(dnp no)
 		(uuid "c6812080-6870-4c74-9729-fb56fa1001de")
 		(property "Reference" "#FLG01"
-			(at 80.01 23.75 0)
+			(at 78.74 25.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9742,7 +9814,7 @@
 			)
 		)
 		(property "Value" "PWR"
-			(at 80.01 29.59 0)
+			(at 78.74 30.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9753,7 +9825,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 26.67 0)
+			(at 78.74 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9764,7 +9836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 26.67 0)
+			(at 78.74 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9775,7 +9847,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 26.67 0)
+			(at 78.74 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

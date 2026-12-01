@@ -4413,6 +4413,12 @@
 		(uuid "0e760657-fe0a-49c6-9c77-d0659eff1bc7")
 	)
 	(junction
+		(at 220.98 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11822d55-b665-47cd-b24f-0dafedbfde58")
+	)
+	(junction
 		(at 264.16 205.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4423,12 +4429,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24bd7544-259e-4b3a-b2ad-dbbe88648a26")
-	)
-	(junction
-		(at 212.09 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2668982e-6193-4551-95a7-a62aa3121a6c")
 	)
 	(junction
 		(at 68.58 200.66)
@@ -4848,7 +4848,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 24.13) (xy 220.98 25.4)
+			(xy 220.98 22.86) (xy 220.98 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5268,7 +5268,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 16.51) (xy 212.09 21.59)
+			(xy 210.82 16.51) (xy 210.82 22.86)
 		)
 		(stroke
 			(width 0)
@@ -5305,6 +5305,16 @@
 			(type default)
 		)
 		(uuid "32e16f21-4d30-4690-b8f9-bf2e783aa7c5")
+	)
+	(wire
+		(pts
+			(xy 220.98 22.86) (xy 231.14 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33a82b93-b8ad-4a35-9582-d97ee1c65f2d")
 	)
 	(wire
 		(pts
@@ -6088,16 +6098,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 21.59) (xy 210.82 22.86)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "84258884-2ecb-4764-8cb6-240496e0f295")
-	)
-	(wire
-		(pts
 			(xy 334.01 123.19) (xy 334.01 118.11)
 		)
 		(stroke
@@ -6215,16 +6215,6 @@
 			(type solid)
 		)
 		(uuid "8e2783ce-14c2-4be5-b0cc-7289c55f4c7b")
-	)
-	(wire
-		(pts
-			(xy 210.82 21.59) (xy 231.14 21.59)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "8ef7e568-efb1-4535-8a4e-dfc2503e4fa4")
 	)
 	(wire
 		(pts
@@ -6868,26 +6858,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 24.13) (xy 210.82 22.86)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "dbeed2ae-0e4a-476d-808b-7cb3a4614651")
-	)
-	(wire
-		(pts
-			(xy 210.82 24.13) (xy 220.98 24.13)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "de74c50f-8693-4da8-9990-e1d530e1e670")
-	)
-	(wire
-		(pts
 			(xy 101.6 36.83) (xy 101.6 39.37)
 		)
 		(stroke
@@ -7058,6 +7028,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 22.86) (xy 220.98 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8bb792-7053-43d9-a670-6ee94afbe9ae")
+	)
+	(wire
+		(pts
 			(xy 285.75 203.2) (xy 285.75 213.36)
 		)
 		(stroke
@@ -7178,7 +7158,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 25.4) (xy 231.14 21.59)
+			(xy 231.14 25.4) (xy 231.14 22.86)
 		)
 		(stroke
 			(width 0)
@@ -7366,7 +7346,7 @@
 		)
 		(uuid "2212be15-4912-4c81-aa64-16b91926c338")
 	)
-	(label "VDD12TX2"
+	(label "VDD12TX"
 		(at 270.51 90.17 0)
 		(effects
 			(font
@@ -7386,7 +7366,7 @@
 		)
 		(uuid "2b05beef-e7f8-4b78-b93e-de1263f3d295")
 	)
-	(label "VDD12TX1"
+	(label "VDD12TX"
 		(at 270.51 97.79 0)
 		(effects
 			(font
@@ -7696,8 +7676,8 @@
 		)
 		(uuid "9b5deaae-0668-40da-bb03-5d428e8b1619")
 	)
-	(label "VDD12TX2"
-		(at 220.98 21.59 180)
+	(label "VDD12TX"
+		(at 220.98 22.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7795,16 +7775,6 @@
 			(justify left bottom)
 		)
 		(uuid "b51bb754-b431-4f36-9547-4521e9d7942d")
-	)
-	(label "VDD12TX1"
-		(at 220.98 24.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b836d3e4-9e2a-4788-bd24-03d0d496056d")
 	)
 	(label "ECAT_A_CTD"
 		(at 337.82 213.36 0)
@@ -14701,7 +14671,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 212.09 16.51 0)
+		(at 210.82 16.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14711,7 +14681,7 @@
 		(dnp no)
 		(uuid "8ae350b3-377b-440f-970e-9b98576b7763")
 		(property "Reference" "#FLG08"
-			(at 212.09 13.59 0)
+			(at 210.82 13.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14722,7 +14692,7 @@
 			)
 		)
 		(property "Value" "PWR"
-			(at 212.09 19.43 0)
+			(at 210.82 19.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14733,7 +14703,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 16.51 0)
+			(at 210.82 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14744,7 +14714,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 16.51 0)
+			(at 210.82 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14755,7 +14725,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 212.09 16.51 0)
+			(at 210.82 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
