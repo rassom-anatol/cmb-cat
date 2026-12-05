@@ -10957,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 1K M1005 1% 63mW"
+		(property "Part Description" "Resistor 900k 0402 1%"
 			(at 229.87 39.37 0)
 			(hide yes)
 			(show_name no)
