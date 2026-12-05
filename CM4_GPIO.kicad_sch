@@ -17466,6 +17466,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 231.14 125.73 0)
 			(show_name no)
@@ -17498,7 +17509,7 @@
 				)
 			)
 		)
-		(property "Field6" "SN74LVC1G07DCK3"
+		(property "Field6" "SN74LVC1G07QDCKRQ1"
 			(at 231.14 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17520,7 +17531,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Buffer, Non-Inverting 1 Element 1 Bit per Element Open Drain Output SC-70-5"
+		(property "Part Description" "Buffer, open-drain, single, SC-70-5, AEC-Q100"
 			(at 231.14 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17605,6 +17616,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 40.64 237.49 0)
 			(show_name no)
@@ -17637,7 +17659,7 @@
 				)
 			)
 		)
-		(property "Field6" "SN74LVC1G07DCK3"
+		(property "Field6" "SN74LVC1G07QDCKRQ1"
 			(at 40.64 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -17659,7 +17681,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Buffer, Non-Inverting 1 Element 1 Bit per Element Open Drain Output SC-70-5"
+		(property "Part Description" "Buffer, open-drain, single, SC-70-5, AEC-Q100"
 			(at 40.64 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -17852,7 +17874,7 @@
 				)
 			)
 		)
-		(property "Field6" "2off DF40C-100DS-0.4V"
+		(property "Field6" ""
 			(at 78.74 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -17863,7 +17885,7 @@
 				)
 			)
 		)
-		(property "Field7" "Hirose"
+		(property "Field7" ""
 			(at 78.74 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -18951,6 +18973,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 364.49 77.47 0)
 			(show_name no)
@@ -18983,7 +19016,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "Field7" "KOA Speer"
 			(at 364.49 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -18994,7 +19027,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73G1ETQTP4700D         "
+		(property "Field6" "RK73G1ETTP4700D"
 			(at 364.49 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19095,6 +19128,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 364.49 82.55 0)
 			(show_name no)
@@ -19127,7 +19171,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA EUROPE GMBH"
+		(property "Field7" "KOA Speer"
 			(at 364.49 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -19138,7 +19182,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73G1ETQTP4700D         "
+		(property "Field6" "RK73G1ETTP4700D"
 			(at 364.49 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -19938,7 +19982,7 @@
 				)
 			)
 		)
-		(property "Field6" "nf"
+		(property "Field6" ""
 			(at 140.716 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -19949,7 +19993,7 @@
 				)
 			)
 		)
-		(property "Field7" "nf"
+		(property "Field7" ""
 			(at 140.716 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -20318,7 +20362,7 @@
 				)
 			)
 		)
-		(property "Field6" "nf"
+		(property "Field6" ""
 			(at 129.54 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -20329,7 +20373,7 @@
 				)
 			)
 		)
-		(property "Field7" "nf"
+		(property "Field7" ""
 			(at 129.54 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -25374,7 +25418,7 @@
 				)
 			)
 		)
-		(property "Field6" "nf"
+		(property "Field6" ""
 			(at 40.64 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -25385,7 +25429,7 @@
 				)
 			)
 		)
-		(property "Field7" "nf"
+		(property "Field7" ""
 			(at 40.64 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -27055,6 +27099,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 121.92 209.55 0)
 			(show_name no)
@@ -27087,7 +27142,7 @@
 				)
 			)
 		)
-		(property "Field6" "SN74LVC1G07DCK3"
+		(property "Field6" "SN74LVC1G07QDCKRQ1"
 			(at 121.92 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -27109,7 +27164,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Buffer, Non-Inverting 1 Element 1 Bit per Element Open Drain Output SC-70-5"
+		(property "Part Description" "Buffer, open-drain, single, SC-70-5, AEC-Q100"
 			(at 121.92 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -27781,6 +27836,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 147.32 85.09 0)
 			(show_name no)
@@ -27813,7 +27879,7 @@
 				)
 			)
 		)
-		(property "Field6" "SN74LVC1G07DCK3"
+		(property "Field6" "SN74LVC1G07QDCKRQ1"
 			(at 147.32 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -27835,7 +27901,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Buffer, Non-Inverting 1 Element 1 Bit per Element Open Drain Output SC-70-5"
+		(property "Part Description" "Buffer, open-drain, single, SC-70-5, AEC-Q100"
 			(at 147.32 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -28030,7 +28096,7 @@
 				)
 			)
 		)
-		(property "Field6" "nf"
+		(property "Field6" ""
 			(at 130.81 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -28041,7 +28107,7 @@
 				)
 			)
 		)
-		(property "Field7" "nf"
+		(property "Field7" ""
 			(at 130.81 40.64 0)
 			(hide yes)
 			(show_name no)

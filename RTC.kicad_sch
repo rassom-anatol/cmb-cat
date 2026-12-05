@@ -2453,6 +2453,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 215.9 57.15 0)
 			(show_name no)
@@ -2485,7 +2496,7 @@
 				)
 			)
 		)
-		(property "Field6" "SN74LVC1G07DCK3"
+		(property "Field6" "SN74LVC1G07QDCKRQ1"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2507,7 +2518,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Buffer, Non-Inverting 1 Element 1 Bit per Element Open Drain Output SC-70-5"
+		(property "Part Description" "Buffer, open-drain, single, SC-70-5, AEC-Q100"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2592,6 +2603,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 184.15 49.53 0)
 			(show_name no)
@@ -2602,7 +2624,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 184.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2613,7 +2635,7 @@
 				)
 			)
 		)
-		(property "Field5" "1458807"
+		(property "Field5" ""
 			(at 184.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2624,7 +2646,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "Field7" "KOA Speer"
 			(at 184.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2635,7 +2657,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF5103"
+		(property "Field6" "RK73H1ETTP5103F"
 			(at 184.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2646,7 +2668,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 510K M1005 1% 63mW"
+		(property "Part Description" "Resistor 510K 0402 1%"
 			(at 184.15 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2725,6 +2747,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 201.93 49.53 0)
 			(show_name no)
@@ -2735,7 +2768,7 @@
 				)
 			)
 		)
-		(property "Field4" "Farnell"
+		(property "Field4" ""
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2746,7 +2779,7 @@
 				)
 			)
 		)
-		(property "Field5" "1458807"
+		(property "Field5" ""
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2757,7 +2790,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "Field7" "KOA Speer"
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2768,7 +2801,7 @@
 				)
 			)
 		)
-		(property "Field6" "MCR01MZPF5103"
+		(property "Field6" "RK73H1ETTP5103F"
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2779,7 +2812,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 510K M1005 1% 63mW"
+		(property "Part Description" "Resistor 510K 0402 1%"
 			(at 201.93 49.53 0)
 			(hide yes)
 			(show_name no)
