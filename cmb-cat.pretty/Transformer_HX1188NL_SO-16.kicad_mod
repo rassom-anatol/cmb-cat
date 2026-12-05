@@ -251,4 +251,15 @@
 		(roundrect_rratio 0.25)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/cmb-cat.3dshapes/HX1188NL.step"
+		(offset
+			(xyz 0 0 1.397)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
 )

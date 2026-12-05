@@ -22,12 +22,6 @@ no vias at all, so they must be added either in the footprint or as a via array 
 Section 19 of `00001909A.pdf` is an image with no extractable text, so pad geometry has not
 been checked. Measure it from the drawing before fabrication.
 
-**`Transformer_HX1188NL_SO-16` has no 3D model.**
-KiCad ships no body for the Halo/Pulse N5 SO-16 (only `Transformer_Ethernet_HALO_TG111-MSC13`,
-a different package), so the footprint deliberately carries no `(model ...)` line rather than
-point at the wrong shape. Body is 7.11 x 12.70 x 5.97 mm with 0.13 mm standoff. Pull the STEP
-from Pulse if a 3D check of the EtherCAT corner is needed.
-
 **MPM3810 footprint is unusable if that part is ever revisited.**
 The downloaded `QFN-12_MPM3810_MNP.kicad_mod` has five pads at 0.127 × 0.127 mm — generator
 defaults, not real lands — including both OUT pins. Superseded by MUN12AD01-SH, but do not
@@ -567,8 +561,22 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   side. Built `cmb-cat:Transformer_HX1188NL` (datasheet pin names, TG110 pin coordinates kept
   so the existing wires hold) and `cmb-cat:Transformer_HX1188NL_SO-16` to the datasheet's
   suggested land pattern. The stock `Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm` was close
-  but not right: pads 0.60 x 1.375 mm against the specified 0.76 x 1.65, and an inner span of
-  7.60 mm against 6.86, which cut the heel fillet on every lead
+  but not right. Cross-checked afterwards against Pulse's own KiCad download, which ships an
+  IPC-generated `SOIC127P940X597-16N` rather than the drawn pattern — a third set of numbers
+  again. Measured against the real lead (toe +-4.70, heel +-3.81, 0.51 wide, from sheet 3):
+
+  | land pattern | inner | outer | heel fillet | toe fillet |
+  |---|---|---|---|---|
+  | Pulse suggested — **in use** | 6.86 | 10.16 | **0.38** | 0.38 |
+  | Pulse's KiCad download (IPC) | 7.11 | 10.30 | 0.26 | 0.45 |
+  | stock KiCad Halo N5 | 7.60 | 10.35 | **0.01** | 0.47 |
+
+  The stock footprint put the pad's inner edge at 3.80 mm with the lead heel at 3.81 — no heel
+  fillet at all. The IPC one is serviceable; the vendor pattern is balanced, so it wins.
+  Pulse's symbol pin names were also checked and match ours exactly, pin for pin.
+  3D model is Pulse's own `HX1188NL_3D.STEP` (declared in INCH, so no scaling), verified by
+  rendering the board: leads land centred with 0.38 mm of pad showing at heel and toe, body
+  seated at Z=0 and 5.969 mm tall against the datasheet's .235 [5.97]
 - `cmb-cat.pretty` duplicate removed from the global footprint table — the global entry used
   `${KIPRJMOD}`, which resolves to nothing outside the project and hid the library from the
   Footprint Editor
