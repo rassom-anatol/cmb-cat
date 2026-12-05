@@ -3682,9 +3682,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 60.96 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3693,8 +3692,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 60.96 60.96 0)
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4233,9 +4233,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 60.96 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4244,8 +4243,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 60.96 50.8 0)
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

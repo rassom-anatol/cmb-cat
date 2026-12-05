@@ -5521,6 +5521,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 44.45 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.20 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -5557,16 +5567,6 @@
 		(property "Field6" "RK73H2ETTD1004F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 44.45 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7215,9 +7215,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 111.76 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7226,8 +7225,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 111.76 179.07 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8211,6 +8211,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 55.88 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.67 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -8236,16 +8246,6 @@
 		(property "Field6" "875105344010"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9278,6 +9278,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 163.957 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$2.59 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -9303,16 +9313,6 @@
 		(property "Field6" "ECASD61C107M012KA0"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 163.957 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9982,6 +9982,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 252.73 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.67 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -10007,16 +10017,6 @@
 		(property "Field6" "875105344010"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 252.73 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11234,6 +11234,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 44.45 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.60 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -11270,16 +11280,6 @@
 		(property "Field6" "1812HC102KAT2A"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 44.45 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
