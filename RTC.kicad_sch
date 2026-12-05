@@ -3337,6 +3337,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.86 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 67.818 55.372 0)
 			(show_name no)
@@ -3347,7 +3358,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "ABS07-32.768KHZ-7-T"
 			(at 67.818 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -3358,7 +3369,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "Abracon"
 			(at 67.818 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -3369,7 +3380,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Crystal 32.768KHz 7pF 20pmm"
+		(property "Part Description" "Crystal 32.768kHz 7pF 3215"
 			(at 67.818 55.372 0)
 			(hide yes)
 			(show_name no)
@@ -3975,6 +3986,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.35 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "JST GH 2-pos side-entry SMD"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "JST"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "SM02B-GHS-TB"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 29.21 45.72 0)
 			(hide yes)
@@ -4046,6 +4101,50 @@
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20005010F.pdf"
 			(at 91.44 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$1.01 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "RTC/calendar I2C TDFN-8 2x3"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Microchip"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "MCP7940NT-I/MNY"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
