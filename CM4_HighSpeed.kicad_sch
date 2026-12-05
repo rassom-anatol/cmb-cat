@@ -9459,28 +9459,6 @@
 				)
 			)
 		)
-		(property "Field5" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
 			(at 121.92 41.91 0)
 			(show_name no)
@@ -10571,28 +10549,6 @@
 		)
 		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 166.37 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 166.37 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 166.37 38.1 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

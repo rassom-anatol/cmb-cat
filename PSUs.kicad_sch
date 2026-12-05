@@ -6732,28 +6732,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 93.98 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 93.98 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Field7" "KOA Speer"
 			(at 93.98 46.99 0)
 			(hide yes)
@@ -6857,28 +6835,6 @@
 		)
 		(property "Description" "22.1K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 107.95 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 107.95 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 107.95 191.77 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7147,17 +7103,6 @@
 			)
 		)
 		(property "Field4" ""
-			(at 111.76 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
 			(at 111.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7730,28 +7675,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 102.87 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 102.87 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Field7" "KOA Speer"
 			(at 102.87 68.58 0)
 			(hide yes)
@@ -8006,7 +7929,7 @@
 				)
 			)
 		)
-		(property "Description" "29.8K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
+		(property "Description" "29.8k +/-1% 0402 - MPN UNRESOLVED: RK73H1ETTP2982F not stocked at Digikey"
 			(at 143.51 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,18 +7939,7 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 143.51 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
+		(property "Field7" ""
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8038,18 +7950,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA Speer"
-			(at 143.51 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "RK73H1ETTP2982F"
+		(property "Field6" ""
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8152,17 +8053,6 @@
 			)
 		)
 		(property "Field4" "16SVPC100M"
-			(at 55.88 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
 			(at 55.88 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8549,28 +8439,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Field7" "KOA Speer"
 			(at 78.74 63.5 0)
 			(hide yes)
@@ -8674,28 +8542,6 @@
 		)
 		(property "Description" "11.5K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 100.33 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 100.33 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 100.33 40.64 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9094,28 +8940,6 @@
 		)
 		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 102.87 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 102.87 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 102.87 82.55 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9919,17 +9743,6 @@
 				)
 			)
 		)
-		(property "Field5" ""
-			(at 252.73 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Part Description" "  CAP ALUM POLY 100UF 20% 16V SMD"
 			(at 252.73 38.1 0)
 			(hide yes)
@@ -10465,28 +10278,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 100.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 100.33 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Field7" "KOA Speer"
 			(at 100.33 25.4 0)
 			(hide yes)
@@ -10752,28 +10543,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 171.45 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 171.45 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Field7" "KOA Speer"
 			(at 171.45 59.69 0)
 			(hide yes)
@@ -11014,28 +10783,6 @@
 		)
 		(property "Description" "100k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 163.83 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 163.83 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 163.83 40.64 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11319,28 +11066,6 @@
 		)
 		(property "Description" "13.3K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 78.74 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 78.74 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 78.74 39.37 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

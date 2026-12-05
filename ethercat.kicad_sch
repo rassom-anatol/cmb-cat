@@ -8399,17 +8399,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 68.58 189.23 0)
 			(show_name no)
@@ -8806,17 +8795,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP1002F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9668,17 +9646,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP1212F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10919,17 +10886,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 398.78 34.29 0)
 			(show_name no)
@@ -11224,17 +11180,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP4990F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12552,17 +12497,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 38.1 189.23 0)
 			(show_name no)
@@ -12807,17 +12741,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP1002F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13674,17 +13597,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 317.5 127 0)
 			(show_name no)
@@ -13901,28 +13813,6 @@
 			)
 		)
 		(property "Field6" "RK73Z1ETTP"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14159,17 +14049,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "270R +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 312.42 110.49 0)
 			(show_name no)
@@ -14396,17 +14275,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 407.67 34.29 0)
 			(show_name no)
@@ -14499,17 +14367,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP1001F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -15795,28 +15652,6 @@
 				)
 			)
 		)
-		(property "Field5" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
 			(at 285.75 189.23 0)
 			(show_name no)
@@ -16845,17 +16680,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 48.26 189.23 0)
 			(show_name no)
@@ -17464,17 +17288,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "1k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 326.39 127 0)
 			(show_name no)
@@ -17767,17 +17580,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP49R9F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -18367,28 +18169,6 @@
 			)
 		)
 		(property "Field6" "RK73Z1ETTP"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19106,17 +18886,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 58.42 189.23 0)
 			(show_name no)
@@ -19371,17 +19140,6 @@
 				)
 			)
 		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 264.16 189.23 0)
 			(show_name no)
@@ -19550,17 +19308,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP49R9F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -19895,17 +19642,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP1002F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -21382,17 +21118,6 @@
 			)
 		)
 		(property "Field6" "RK73H1ETTP49R9F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
