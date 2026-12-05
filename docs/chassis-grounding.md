@@ -86,21 +86,28 @@ area is small within one robot, and at these frequencies both-ends bonding beats
 
 ## Component choice
 
-**1 nF / 2 kV in 1206, not 0805.** The 2 kV rating describes the ceramic between the
-capacitor's own electrodes. What actually breaks down first is the board surface between the
-chassis-side pad and the GND-side pad, and *that gap is the isolation barrier*:
+**1 nF / 3 kV in 1812** (changed from 1206 on 2026-12-05). The voltage rating describes
+the ceramic between the capacitor's own electrodes. What actually breaks down first is the
+board surface between the chassis-side pad and the GND-side pad, and *that gap is the
+isolation barrier*:
 
 | Case | Pad-to-pad gap | Overall land |
 |---|---|---|
 | 0603 | 0.65 mm | 2.45 mm |
 | 0805 | 0.90 mm | 2.90 mm |
-| **1206** | **1.80 mm** | 4.10 mm |
+| 1206 | 1.80 mm | 4.10 mm |
+| **1812** | **2.70 mm** | 5.70 mm |
 
 Ethernet's isolation requirement is 1500 Vrms for one minute, and EtherCAT inherits it. At
 roughly 1 mm per kV of creepage on an uncoated surface that needs about 1.5 mm — more than
-0805 provides, comfortably inside 1206. There are only three such caps and they sit in an
-uncongested corner, so 1.2 mm of extra length each is a poor trade against halving the
-barrier on the one component whose whole job is to be the barrier.
+0805 provides, inside 1206, and with real margin at 1812's 2.70 mm.
+
+The part is `1812HC102KAT2A` (KYOCERA AVX, 1 nF, **3 kV**, X7R, -55/+125 C), 183,000 in
+stock, $0.60. It replaced KEMET `C1206C102KGRACTU` (1 nF 2 kV 1206) which cost **$1.55** —
+the single most expensive line in the passive BOM at $10.85 a board. The 1812 part is both
+cheaper and better: 3 kV instead of 2 kV, and 2.70 mm of creepage instead of 1.80 mm, for
+$4.20 a board across all seven. The cost is board area, which is the real trade on a
+65 x 57 mm outline.
 
 R63/R66/R70/R71 are 1 MΩ in **1210** for the same creepage reason, not for power.
 

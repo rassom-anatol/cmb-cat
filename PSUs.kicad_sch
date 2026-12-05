@@ -11201,7 +11201,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1n/2kV"
+		(property "Value" "1n/3kV"
 			(at 41.656 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11212,7 +11212,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_SMD:C_1812_4532Metric"
 			(at 44.45 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11234,7 +11234,7 @@
 				)
 			)
 		)
-		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+		(property "Price" "$0.60 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11245,7 +11245,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+		(property "Part Description" "Cap 1nF 3kV X7R 1812 - chassis isolation"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11256,7 +11256,7 @@
 				)
 			)
 		)
-		(property "Field7" "KEMET"
+		(property "Field7" "KYOCERA AVX"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11267,7 +11267,7 @@
 				)
 			)
 		)
-		(property "Field6" "C1206C102KGRACTU"
+		(property "Field6" "1812HC102KAT2A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
