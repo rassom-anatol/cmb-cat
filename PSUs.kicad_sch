@@ -885,6 +885,195 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2362,6 +2551,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "3V3 NOT GOOD"
+		(exclude_from_sim no)
+		(at 107.188 153.924 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "957c53d0-2f61-41dc-9209-5a95fd5317c2")
+	)
 	(text "Single chassis-to-GND bond.\nDO NOT REMOVE."
 		(exclude_from_sim no)
 		(at 55.118 133.096 0)
@@ -2492,12 +2692,6 @@
 		(diameter 1.016)
 		(color 0 0 0 0)
 		(uuid "5c8cd1bf-360d-42cb-9f96-c73ce13dedd9")
-	)
-	(junction
-		(at 104.14 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7056dbcf-bf22-48ed-8060-431481b9af3b")
 	)
 	(junction
 		(at 140.97 170.18)
@@ -2887,16 +3081,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 165.1) (xy 124.46 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2de6084a-1f46-4880-be16-0c19a729c5ba")
-	)
-	(wire
-		(pts
 			(xy 143.51 67.31) (xy 143.51 64.77)
 		)
 		(stroke
@@ -3024,6 +3208,16 @@
 			(type default)
 		)
 		(uuid "4baa4e37-42fd-44f7-aa2e-c822953d3f6c")
+	)
+	(wire
+		(pts
+			(xy 104.14 160.02) (xy 104.14 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0622c0-eb16-44d1-ba39-bf2a8081ef8a")
 	)
 	(wire
 		(pts
@@ -3244,6 +3438,16 @@
 			(type default)
 		)
 		(uuid "93a75667-9d9b-4437-baaa-345f1cd38860")
+	)
+	(wire
+		(pts
+			(xy 104.14 151.13) (xy 104.14 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95d87fa6-c471-45c3-88d0-f21f47d4b983")
 	)
 	(wire
 		(pts
@@ -3537,16 +3741,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 152.4) (xy 104.14 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9cf7a81-0e00-46d4-ba81-81cdf339f242")
-	)
-	(wire
-		(pts
 			(xy 97.79 46.99) (xy 100.33 46.99)
 		)
 		(stroke
@@ -3687,16 +3881,6 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 162.56) (xy 104.14 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7c5d3dc-9ab4-4300-ab45-ce2f56d79e5c")
-	)
-	(wire
-		(pts
 			(xy 102.87 74.93) (xy 102.87 78.74)
 		)
 		(stroke
@@ -3717,7 +3901,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 165.1) (xy 104.14 175.26)
+			(xy 104.14 168.91) (xy 104.14 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3846,17 +4030,6 @@
 			(justify left)
 		)
 		(uuid "f42d6b71-a8f4-4d73-aba3-2004f80e8b86")
-	)
-	(hierarchical_label "PGOOD_3V3"
-		(shape output)
-		(at 124.46 165.1 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left)
-		)
-		(uuid "ffe39433-d884-493d-b1ad-349143745eaf")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5105,6 +5278,152 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 104.14 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ab642f8-feec-497a-b4f7-8d41962767b8")
+		(property "Reference" "R12"
+			(at 105.918 163.9316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 105.918 166.243 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 102.362 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/mcr-e.pdf"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field4" "Farnell"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" "9239235"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KOA EUROPE GMBH"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RK73H1ETTP1001F"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Resistor 1K M1005 1% 63mW"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field8" "125049511"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a6b50d7-36c8-4e28-8bab-77cb66bea69f")
+		)
+		(pin "2"
+			(uuid "2dcf465c-ae1c-4fd4-8bfc-03a6e1e1d8db")
+		)
+		(instances
+			(project "cmb-cat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 44.45 125.73 90)
 		(unit 1)
 		(body_style 1)
@@ -5448,6 +5767,152 @@
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 104.14 156.21 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28e8f252-43b0-4f71-8137-059be74a66a7")
+		(property "Reference" "D1"
+			(at 107.1118 155.2194 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED Red"
+			(at 107.1118 157.5308 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://optoelectronics.liteon.com/upload/download/DS22-2000-210/LTST-S270KRKT.pdf"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field4" "Digikey "
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" "LTST-S270KRKT"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "SML-A12U8TT86Q"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Rohm"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field8" "650295101"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "	Red 620nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+			(at 104.14 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f4136e5-8537-44d5-b19b-0dfd90cc4588")
+		)
+		(pin "2"
+			(uuid "44712ccc-9467-4eec-8f50-b4082c2ec5d5")
+		)
+		(instances
+			(project "cmb-cat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -5973,84 +6438,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 104.14 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3dfd02be-e91e-44e4-9e0c-a4b5a26ee744")
-		(property "Reference" "#PWR07"
-			(at 104.14 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 101.6 148.336 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 104.14 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fad476cb-06c0-4977-95d2-88c6ee873e1f")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 247.65 43.18 90)
 		(unit 1)
@@ -6335,7 +6722,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 93.98 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6345,7 +6732,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 93.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +6754,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 93.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6378,7 +6765,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP4991F"
 			(at 93.98 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6468,7 +6855,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "22.1K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 107.95 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6478,7 +6865,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 107.95 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -6500,7 +6887,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 107.95 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -6511,7 +6898,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP2212F"
 			(at 107.95 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -7333,7 +7720,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "18.7K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 102.87 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,7 +7730,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 102.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7365,7 +7752,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 102.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7376,7 +7763,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP1872F"
 			(at 102.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7619,7 +8006,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "29.8K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 143.51 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7629,7 +8016,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7651,7 +8038,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7662,7 +8049,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP2982F"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8152,7 +8539,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 78.74 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8162,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 78.74 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8184,7 +8571,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 78.74 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8195,7 +8582,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP4991F"
 			(at 78.74 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8285,7 +8672,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "11.5K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 100.33 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8295,7 +8682,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 100.33 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8317,7 +8704,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 100.33 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8328,7 +8715,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP1152F"
 			(at 100.33 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8705,7 +9092,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 102.87 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8715,7 +9102,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8737,7 +9124,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8748,7 +9135,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP4991F"
 			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10068,7 +10455,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "18.7K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 100.33 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10078,7 +10465,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 100.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10100,7 +10487,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 100.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10111,7 +10498,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP1872F"
 			(at 100.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10225,6 +10612,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 104.14 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1b186ad-99cc-41a6-a59f-c5f419016693")
+		(property "Reference" "#PWR068"
+			(at 104.14 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 104.14 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 104.14 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2da30c2a-b1fa-4ac4-9a23-e01d2526a978")
+		)
+		(instances
+			(project "cmb-cat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 171.45 59.69 0)
 		(unit 1)
@@ -10277,7 +10742,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 171.45 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10287,7 +10752,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 171.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10309,7 +10774,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 171.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10320,7 +10785,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP4991F"
 			(at 171.45 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10547,7 +11012,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 163.83 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10557,7 +11022,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 163.83 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10579,7 +11044,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 163.83 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10590,7 +11055,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP1003F"
 			(at 163.83 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10801,152 +11266,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 104.14 158.75 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa6795f3-7056-4543-ae31-7b1a1a767c9e")
-		(property "Reference" "R18"
-			(at 106.68 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 108.712 157.734 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 105.918 158.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" "Resistor 10K M1005 1% 63mW"
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field8" ""
-			(at 104.14 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97a13ec5-a759-4c8b-a9b0-b469f9d47b74")
-		)
-		(pin "2"
-			(uuid "1519963c-02f9-4ec1-b9cd-61fcc0761951")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005d31f999"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 78.74 39.37 180)
 		(unit 1)
 		(body_style 1)
@@ -10998,7 +11317,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "13.3K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 78.74 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11008,7 +11327,7 @@
 				)
 			)
 		)
-		(property "Field4" ""
+		(property "Field4" "Digikey"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11030,7 +11349,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11041,7 +11360,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP1332F"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
