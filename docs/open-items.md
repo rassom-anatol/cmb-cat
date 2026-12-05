@@ -22,10 +22,11 @@ no vias at all, so they must be added either in the footprint or as a via array 
 Section 19 of `00001909A.pdf` is an image with no extractable text, so pad geometry has not
 been checked. Measure it from the drawing before fabrication.
 
-**Move `cmb-cat.pretty` from the global footprint table to the project table.**
-It is currently registered globally with a `${KIPRJMOD}` path, which resolves to whatever
-project happens to be open. Works here, breaks portability and warns in other projects.
-Preferences → Manage Footprint Libraries → Project Specific Libraries.
+**`Transformer_HX1188NL_SO-16` has no 3D model.**
+KiCad ships no body for the Halo/Pulse N5 SO-16 (only `Transformer_Ethernet_HALO_TG111-MSC13`,
+a different package), so the footprint deliberately carries no `(model ...)` line rather than
+point at the wrong shape. Body is 7.11 x 12.70 x 5.97 mm with 0.13 mm standoff. Pull the STEP
+from Pulse if a 3D check of the EtherCAT corner is needed.
 
 **MPM3810 footprint is unusable if that part is ever revisited.**
 The downloaded `QFN-12_MPM3810_MNP.kicad_mod` has five pads at 0.127 × 0.127 mm — generator
@@ -99,9 +100,11 @@ exported netlist.
 
 Front end per port: 4x 49.9R 1% from TXP/TXN/RXP/RXN to `VDD33TXRX(n)`, plus a 0R from the
 commoned transformer centre taps to the same rail — this is the topology reconstructed from
-Microchip's own `EVB-LAN9252-SPI` Altium files, not a guess. Magnetics are Halo
-`TG110-E050N5RL` (one per port); `Wuerth 749013011A` is the second source and uses the same
-KiCad symbol and footprint. Cable side goes through a 1 nF / 2 kV cap to chassis (`Earth`) and
+Microchip's own `EVB-LAN9252-SPI` Altium files, not a guess. Magnetics are Pulse
+`HX1188NLT` (one per port), on the project symbol `cmb-cat:Transformer_HX1188NL` and footprint
+`cmb-cat:Transformer_HX1188NL_SO-16`. A second source has not been re-qualified since the swap
+off Halo `TG110-E050N5RL` — any candidate must be checked against the HX1188NL land pattern,
+not assumed pin-compatible. Cable side goes through a 1 nF / 2 kV cap to chassis (`Earth`) and
 out to a JST GH `SM05B-GHS-TB` 5-pin right-angle connector per port, pinned
 **TX+, TX-, shield, RX+, RX-** so the shield sits between the pairs as a guard.
 
@@ -558,6 +561,17 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   internal pulls - *"these inputs must be connected to either VCC or VSS"* - unlike onsemi's
   CAT24C32. WP is on jumper JP1 with R16
 - J20 (30-way FFC) replaced by J21 (FH12-24S-0.5SH(55))
+- EtherCAT magnetics `TG110-E050N5xx` (NRND) replaced by Pulse `HX1188NLT`. Pin functions map
+  1:1 and the netlist is byte-identical across the swap, so no rewiring was needed — verified
+  against Pulse drawing PS-2005.001-G rev H sheet 2, which marks pins 9-11/14-16 as the media
+  side. Built `cmb-cat:Transformer_HX1188NL` (datasheet pin names, TG110 pin coordinates kept
+  so the existing wires hold) and `cmb-cat:Transformer_HX1188NL_SO-16` to the datasheet's
+  suggested land pattern. The stock `Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm` was close
+  but not right: pads 0.60 x 1.375 mm against the specified 0.76 x 1.65, and an inner span of
+  7.60 mm against 6.86, which cut the heel fillet on every lead
+- `cmb-cat.pretty` duplicate removed from the global footprint table — the global entry used
+  `${KIPRJMOD}`, which resolves to nothing outside the project and hid the library from the
+  Footprint Editor
 - TMC8100 symbol and footprint added to the project library; part not yet placed
 - Watchdog pet line buffered (U8) with R69 pull-up and D3/R11 heartbeat LED
 - VBUS connected end to end - J5's four USB-C VBUS pins now reach U13 pin 2 (TPS2121 IN2)

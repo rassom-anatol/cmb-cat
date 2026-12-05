@@ -1516,7 +1516,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transformer:TG110-E050N5xx"
+		(symbol "cmb-cat:Transformer_HX1188NL"
 			(pin_names
 				(hide yes)
 			)
@@ -1525,7 +1525,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TR"
+			(property "Reference" "T"
 				(at 0 10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1535,7 +1535,7 @@
 					)
 				)
 			)
-			(property "Value" "TG110-E050N5xx"
+			(property "Value" "HX1188NLT"
 				(at 0 -10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1545,7 +1545,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Transformer_SMD:Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm"
+			(property "Footprint" "cmb-cat:Transformer_HX1188NL_SO-16"
 				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1556,7 +1556,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.haloelectronics.com/pdf/discrete-ultra-100baset.pdf"
+			(property "Datasheet" "https://productfinder.pulseeng.com/products/datasheets/HX1188NL.pdf"
 				(at 0 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1567,7 +1567,7 @@
 					)
 				)
 			)
-			(property "Description" "Ethernet LAN 10/100 Base-Tx Transformer"
+			(property "Description" "Pulse HX1188NLT 10/100 Base-T LAN magnetics, 1:1, single port, SO-16"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1578,7 +1578,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "single port ethernet transformer"
+			(property "ki_keywords" "ethernet lan magnetics transformer 10/100 single port pulse hx1188"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1589,7 +1589,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Transformer*Ethernet*Halo*N5*"
+			(property "ki_fp_filters" "Transformer*HX1188NL*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1600,7 +1600,29 @@
 					)
 				)
 			)
-			(symbol "TG110-E050N5xx_0_1"
+			(property "Field6" "HX1188NLT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Field7" "Pulse Electronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Transformer_HX1188NL_0_1"
 				(rectangle
 					(start -7.62 10.16)
 					(end 7.62 -10.16)
@@ -1804,7 +1826,7 @@
 					)
 				)
 			)
-			(symbol "TG110-E050N5xx_1_1"
+			(symbol "Transformer_HX1188NL_1_1"
 				(circle
 					(center -5.207 6.985)
 					(radius 0.1778)
@@ -2329,7 +2351,7 @@
 				(pin passive line
 					(at 10.16 7.62 180)
 					(length 2.54)
-					(name "TX-"
+					(name "TD+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2347,7 +2369,7 @@
 				(pin passive line
 					(at 10.16 5.08 180)
 					(length 2.54)
-					(name "C_TX"
+					(name "TCT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2365,7 +2387,7 @@
 				(pin passive line
 					(at 10.16 2.54 180)
 					(length 2.54)
-					(name "TX+"
+					(name "TD-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2421,7 +2443,7 @@
 				(pin passive line
 					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "RX-"
+					(name "RD+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2439,7 +2461,7 @@
 				(pin passive line
 					(at 10.16 -5.08 180)
 					(length 2.54)
-					(name "C_RX"
+					(name "RCT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2457,7 +2479,7 @@
 				(pin passive line
 					(at 10.16 -7.62 180)
 					(length 2.54)
-					(name "RX+"
+					(name "RD-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2475,7 +2497,7 @@
 				(pin passive line
 					(at -10.16 -7.62 0)
 					(length 2.54)
-					(name "RD+"
+					(name "RX-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2493,7 +2515,7 @@
 				(pin passive line
 					(at -10.16 -5.08 0)
 					(length 2.54)
-					(name "C_RD"
+					(name "CMT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2511,7 +2533,7 @@
 				(pin passive line
 					(at -10.16 -2.54 0)
 					(length 2.54)
-					(name "RD-"
+					(name "RX+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2567,7 +2589,7 @@
 				(pin passive line
 					(at -10.16 2.54 0)
 					(length 2.54)
-					(name "TD+"
+					(name "TX-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2585,7 +2607,7 @@
 				(pin passive line
 					(at -10.16 5.08 0)
 					(length 2.54)
-					(name "C_TD"
+					(name "CMT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2603,7 +2625,7 @@
 				(pin passive line
 					(at -10.16 7.62 0)
 					(length 2.54)
-					(name "TD-"
+					(name "TX+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -11224,7 +11246,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transformer:TG110-E050N5xx")
+		(lib_id "cmb-cat:Transformer_HX1188NL")
 		(at 322.58 208.28 180)
 		(unit 1)
 		(body_style 1)
@@ -11256,7 +11278,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Transformer_SMD:Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm"
+		(property "Footprint" "cmb-cat:Transformer_HX1188NL_SO-16"
 			(at 322.58 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -11267,7 +11289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://productfinder.pulseeng.com/products/datasheets/HX1188NL.pdf"
 			(at 322.58 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -17698,7 +17720,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transformer:TG110-E050N5xx")
+		(lib_id "cmb-cat:Transformer_HX1188NL")
 		(at 116.84 208.28 180)
 		(unit 1)
 		(body_style 1)
@@ -17730,7 +17752,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Transformer_SMD:Transformer_Ethernet_Halo_N5_SO-16_7.11x12.7mm"
+		(property "Footprint" "cmb-cat:Transformer_HX1188NL_SO-16"
 			(at 116.84 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -17741,7 +17763,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://productfinder.pulseeng.com/products/datasheets/HX1188NL.pdf"
 			(at 116.84 208.28 0)
 			(hide yes)
 			(show_name no)

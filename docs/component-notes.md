@@ -113,6 +113,11 @@ Discrete 10/100 1CT:1CT SMD transformers, **two required**, one per EtherCAT por
 - **Halo TG110** family, e.g. `TG110-E050N5LF` — 16-pin SMD, 12.70 × 7.11 × 6.35 mm
 - Equivalents: Pulse `H1102NL`, Bel Fuse, LINK-PP `LP1102NL` / `LP1183NL`
 
+**Chosen: Pulse `HX1188NLT`** (T1, T2), after `TG110-E050N5xx` went NRND. Same SO-16
+outline, same pin functions. It has its own symbol and land pattern in the project library —
+the stock KiCad `Transformer_Ethernet_Halo_N5_SO-16` footprint does **not** match Pulse's
+suggested pads. See `docs/open-items.md`.
+
 Follow Microchip's **LAN9252 schematic checklist** for termination and coupling.
 
 **Area caution:** two TG110s plus two M8 receptacles plus Bob Smith termination is not

@@ -17,7 +17,7 @@ Each island is soft-bonded to signal GND through **1 MΩ ∥ 1 nF / 2 kV**:
 | Island | Net | Carries | R ∥ C |
 |---|---|---|---|
 | EtherCAT | `ECAT_MH` | `J18.3`, `J19.3` drains, `H3`, plus C104/C105 from the transformer centre taps | R63 ∥ C85 |
-| Ethernet | `Net-(C108-Pad2)` | `U3.19/20` MagJack SHIELD, `H4` | R71 ∥ C108 |
+| Ethernet | `Net-(C108-Pad2)` | `J10.SH1/SH2` shield tabs, `H4` | R71 ∥ C108 |
 | USB | `Net-(J5-SHIELD)` | `J5.SH` shell, `H2` | R70 ∥ C106 |
 | Power | `Net-(C109-Pad1)` | `H1` only — no shield at the power entry | R66 ∥ C109 |
 
@@ -117,7 +117,8 @@ R63/R66/R70/R71 are 1 MΩ in **1210** for the same creepage reason, not for powe
 
 ## Also settled here
 
-`C107` replaced `C1` on the MagJack centre taps (`U3.4/5`). It was **100 nF 16 V in 0402**,
+`C107` replaced `C1` on the Ethernet jack centre taps (`J10.1/6/7/12`, all four commoned).
+It was **100 nF 16 V in 0402**,
 inherited from CM4IO, sitting in the Bob Smith position on the isolated side of the barrier
 with no meaningful surge withstand. Now 1 nF / 2 kV in 1206, matching the EtherCAT side.
 
