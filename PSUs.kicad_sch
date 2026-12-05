@@ -4053,7 +4053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 212.471 39.243 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4077,6 +4077,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 209.55 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4118,7 +4129,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 209.55 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4140,7 +4151,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 209.55 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4199,7 +4210,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 222.631 39.243 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,6 +4234,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 219.71 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4264,7 +4286,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 219.71 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4286,7 +4308,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 219.71 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4345,7 +4367,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 232.791 39.243 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4369,6 +4391,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 229.87 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4410,7 +4443,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 229.87 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4432,7 +4465,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 229.87 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4491,7 +4524,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 241.681 39.243 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4515,6 +4548,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 238.76 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,7 +4600,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4578,7 +4622,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 238.76 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5827,6 +5871,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 104.14 156.21 0)
 			(show_name no)
@@ -5859,7 +5914,7 @@
 				)
 			)
 		)
-		(property "Field6" "SML-A12U8TT86Q"
+		(property "Field6" "LTST-C191KRKT"
 			(at 104.14 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5870,7 +5925,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "Field7" "Lite-On"
 			(at 104.14 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5892,7 +5947,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	Red 620nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+		(property "Part Description" "LED Red 0603 SMD"
 			(at 104.14 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -5940,7 +5995,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 100v"
+		(property "Value" "100n"
 			(at 146.558 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5964,6 +6019,17 @@
 		)
 		(property "Datasheet" "https://psearch.en.murata.com/capacitor/product/GRM155R62A104KE14%23.pdf"
 			(at 157.48 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6005,7 +6071,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM155R62A104KE14D"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 157.48 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6016,7 +6082,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "Field7" "TAIYO YUDEN"
 			(at 157.48 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6027,7 +6093,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 100V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Part Description" "Cap 0.1uF 16V X7R 0402"
 			(at 157.48 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6913,7 +6979,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 123.571 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6937,6 +7003,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 120.65 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6978,7 +7055,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 120.65 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +7077,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 120.65 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -7183,7 +7260,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 35v"
+		(property "Value" "10u 25V"
 			(at 71.374 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7207,6 +7284,17 @@
 		)
 		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail.aspx?partno=GRM21BC8YA106ME11%23"
 			(at 74.93 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,7 +7336,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BC8YA106KE11L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7270,7 +7358,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 74.93 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7410,7 +7498,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 35v"
+		(property "Value" "10u 25V"
 			(at 65.786 41.656 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7434,6 +7522,17 @@
 		)
 		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail.aspx?partno=GRM21BC8YA106ME11%23"
 			(at 69.85 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7475,7 +7574,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BC8YA106KE11L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 69.85 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -7497,7 +7596,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% or 20% 35V Ceramic Capacitor X6S 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 69.85 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -7897,7 +7996,7 @@
 				)
 			)
 		)
-		(property "Value" "29.8K 1%"
+		(property "Value" "31.6K 1%"
 			(at 149.606 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7929,7 +8028,18 @@
 				)
 			)
 		)
-		(property "Description" "29.8k +/-1% 0402 - MPN UNRESOLVED: RK73H1ETTP2982F not stocked at Digikey"
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "31.6k 1% 0402 - sets TPS2121 current limit to 3.5A (datasheet table)"
 			(at 143.51 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7939,7 +8049,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KOA Speer"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7950,7 +8060,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "RK73H1ETTP3162F"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7961,7 +8071,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Resistor 29.8K 0402 1%"
+		(property "Part Description" "Resistor 31.6K 0402 1% - TPS2121 ILM, 3.5A limit"
 			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8187,7 +8297,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 100v"
+		(property "Value" "100n"
 			(at 70.866 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8211,6 +8321,17 @@
 		)
 		(property "Datasheet" "https://psearch.en.murata.com/capacitor/product/GRM155R62A104KE14%23.pdf"
 			(at 76.2 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,7 +8373,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM155R62A104KE14D"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8263,7 +8384,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "Field7" "TAIYO YUDEN"
 			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8274,7 +8395,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 100V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Part Description" "Cap 0.1uF 16V X7R 0402"
 			(at 76.2 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8772,7 +8893,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 100v"
+		(property "Value" "100n"
 			(at 194.056 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8796,6 +8917,17 @@
 		)
 		(property "Datasheet" "https://psearch.en.murata.com/capacitor/product/GRM155R62A104KE14%23.pdf"
 			(at 199.39 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8837,7 +8969,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM155R62A104KE14D"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 199.39 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8848,7 +8980,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "Field7" "TAIYO YUDEN"
 			(at 199.39 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8859,7 +8991,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 100V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Part Description" "Cap 0.1uF 16V X7R 0402"
 			(at 199.39 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9867,7 +9999,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 152.781 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9891,6 +10023,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 149.86 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9932,7 +10075,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 149.86 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9954,7 +10097,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 149.86 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10091,7 +10234,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 143.891 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10115,6 +10258,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 140.97 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10156,7 +10310,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 140.97 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10178,7 +10332,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 140.97 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10613,7 +10767,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n 100v"
+		(property "Value" "100n"
 			(at 59.436 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10637,6 +10791,17 @@
 		)
 		(property "Datasheet" "https://psearch.en.murata.com/capacitor/product/GRM155R62A104KE14%23.pdf"
 			(at 64.77 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10678,7 +10843,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM155R62A104KE14D"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 64.77 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10689,7 +10854,7 @@
 				)
 			)
 		)
-		(property "Field7" "Murata"
+		(property "Field7" "TAIYO YUDEN"
 			(at 64.77 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10700,7 +10865,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	0.1uF 10% 100V Ceramic Capacitor X5R 0402 (1005 Metric)"
+		(property "Part Description" "Cap 0.1uF 16V X7R 0402"
 			(at 64.77 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11220,7 +11385,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 133.731 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11244,6 +11409,17 @@
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf"
 			(at 130.81 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +11461,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 130.81 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11307,7 +11483,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	10uF 10% 10V Ceramic Capacitor X7R 0805 (2012 Metric)"
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
 			(at 130.81 173.99 0)
 			(hide yes)
 			(show_name no)

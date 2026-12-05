@@ -19437,6 +19437,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 124.46 34.29 0)
 			(show_name no)
@@ -19469,7 +19480,7 @@
 				)
 			)
 		)
-		(property "Field6" "SML-A12M8TT86N"
+		(property "Field6" "LTST-C191KGKT"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19480,7 +19491,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "Field7" "Lite-On"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19502,7 +19513,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	Green 572nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+		(property "Part Description" "LED Green 0603 SMD"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21537,6 +21548,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 157.48 67.31 0)
 			(show_name no)
@@ -21558,7 +21580,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "LTST-C191TBKT"
 			(at 157.48 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -21569,7 +21591,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "Lite-On"
 			(at 157.48 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -21591,7 +21613,7 @@
 				)
 			)
 		)
-		(property "Part Description" ""
+		(property "Part Description" "LED Blue 0603 SMD"
 			(at 157.48 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -22841,7 +22863,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 199.77 63.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22874,6 +22896,28 @@
 				)
 			)
 		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "Murata"
 			(at 0 0 0)
 			(hide yes)
@@ -22885,7 +22929,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -23378,7 +23422,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0R"
 			(at 271.272 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23480,7 +23524,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 199.77 35.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23513,6 +23557,28 @@
 				)
 			)
 		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "Murata"
 			(at 0 0 0)
 			(hide yes)
@@ -23524,7 +23590,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -24635,6 +24701,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 241.3 107.95 0)
 			(show_name no)
@@ -24667,7 +24744,7 @@
 				)
 			)
 		)
-		(property "Field6" "SML-A12M8TT86N"
+		(property "Field6" "LTST-C191KGKT"
 			(at 241.3 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -24678,7 +24755,7 @@
 				)
 			)
 		)
-		(property "Field7" "Rohm"
+		(property "Field7" "Lite-On"
 			(at 241.3 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -24700,7 +24777,7 @@
 				)
 			)
 		)
-		(property "Part Description" "	Green 572nm LED Indication - Discrete 2.2V 2-SMD, No Lead"
+		(property "Part Description" "LED Green 0603 SMD"
 			(at 241.3 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -26868,7 +26945,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 331.85 159.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26901,6 +26978,28 @@
 				)
 			)
 		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "Murata"
 			(at 0 0 0)
 			(hide yes)
@@ -26912,7 +27011,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -28228,7 +28327,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0R"
 			(at 231.14 241.808 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31086,7 +31185,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0"
+		(property "Value" "0R"
 			(at 278.892 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)

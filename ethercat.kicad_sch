@@ -11168,7 +11168,7 @@
 				)
 			)
 		)
-		(property "Field7" "KOA Speer"
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11179,7 +11179,29 @@
 				)
 			)
 		)
-		(property "Field6" "RK73H1ETTP4990F"
+		(property "Part Description" "Resistor 499R 0402 1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "YAGEO"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RC0402FR-07499RL"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -12922,7 +12944,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED Yellow"
 			(at 331.978 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12946,6 +12968,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 326.39 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "LED Yellow 0603 SMD"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Lite-On"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LTST-C191KSKT"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13870,7 +13936,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V"
 			(at 307.72 30.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13903,6 +13969,28 @@
 				)
 			)
 		)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10uF 25V X5R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "Murata"
 			(at 0 0 0)
 			(hide yes)
@@ -13914,7 +14002,7 @@
 				)
 			)
 		)
-		(property "Field6" "GRM21BR71A106KA73L"
+		(property "Field6" "GRM21BR61E106KA73L"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -13994,7 +14082,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270R"
+		(property "Value" "1k"
 			(at 314.198 111.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14027,6 +14115,28 @@
 				)
 			)
 		)
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Resistor 1k 0402 1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -14038,7 +14148,7 @@
 				)
 			)
 		)
-		(property "Field6" "RK73H1ETTP2700F"
+		(property "Field6" "RK73H1ETTP1001F"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -14959,7 +15069,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED Green"
 			(at 348.488 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14983,6 +15093,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 342.9 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "LED Green 0603 SMD"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Lite-On"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LTST-C191KGKT"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20053,7 +20207,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "LED Green"
 			(at 318.008 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20077,6 +20231,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 312.42 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "LED Green 0603 SMD"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Lite-On"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "LTST-C191KGKT"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
