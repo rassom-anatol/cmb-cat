@@ -2892,7 +2892,7 @@
 				)
 			)
 		)
-		(property "Field6" "RM EMK105 B7104KV-F"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 158.75 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3038,7 +3038,7 @@
 				)
 			)
 		)
-		(property "Field6" "RM EMK105 B7104KV-F"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 193.04 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3816,7 +3816,7 @@
 				)
 			)
 		)
-		(property "Field6" "RM EMK105 B7104KV-F"
+		(property "Field6" "EMK105B7104KV-F"
 			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
