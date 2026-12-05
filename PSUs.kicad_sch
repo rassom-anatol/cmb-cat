@@ -4086,9 +4086,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 209.55 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4097,8 +4096,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 209.55 38.1 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4243,9 +4243,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 219.71 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4254,8 +4253,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 219.71 38.1 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4400,9 +4400,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 229.87 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4411,8 +4410,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 229.87 38.1 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4557,9 +4557,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 238.76 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4568,8 +4567,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 238.76 38.1 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5521,6 +5521,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.20 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Resistor 1M 1210 1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KOA Speer"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RK73H2ETTD1004F"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 44.45 125.73 0)
 			(show_name no)
@@ -5871,9 +5915,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 104.14 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5882,8 +5925,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 104.14 156.21 0)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6028,9 +6072,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 157.48 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6039,8 +6082,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 157.48 64.77 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6790,6 +6834,7 @@
 		)
 		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 93.98 46.99 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6901,6 +6946,7 @@
 		)
 		(property "Description" "22.1K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 107.95 191.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7012,9 +7058,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 120.65 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7023,8 +7068,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 120.65 173.99 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7169,6 +7215,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 111.76 179.07 0)
 			(show_name no)
@@ -7190,7 +7247,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "C0402C101J5GACTU"
 			(at 111.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7201,7 +7258,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "KEMET"
 			(at 111.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7212,7 +7269,7 @@
 				)
 			)
 		)
-		(property "Part Description" "100pF 10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)"
+		(property "Part Description" "Cap 100pF 50V C0G 0402"
 			(at 111.76 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7293,9 +7350,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 74.93 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7304,8 +7360,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 74.93 86.36 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7531,9 +7588,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 69.85 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7542,8 +7598,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 69.85 39.37 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7766,6 +7823,7 @@
 		)
 		(property "Description" "18.7K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 102.87 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8028,8 +8086,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
+		(property "Description" "31.6k 1% 0402 - sets TPS2121 current limit to 3.5A (datasheet table)"
+			(at 143.51 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8039,8 +8097,9 @@
 				)
 			)
 		)
-		(property "Description" "31.6k 1% 0402 - sets TPS2121 current limit to 3.5A (datasheet table)"
-			(at 143.51 71.12 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8119,7 +8178,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 16V"
 			(at 58.8772 40.513 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8152,6 +8211,39 @@
 				)
 			)
 		)
+		(property "Price" "$0.67 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Wurth Elektronik"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "875105344010"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 55.88 39.37 0)
 			(show_name no)
@@ -8173,7 +8265,7 @@
 				)
 			)
 		)
-		(property "Part Description" "  CAP ALUM POLY 100UF 20% 16V SMD"
+		(property "Part Description" "Cap 100uF 16V polymer Al, 6.3x5.8mm can, 20mOhm ESR"
 			(at 55.88 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8330,9 +8422,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 76.2 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8341,8 +8432,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 76.2 180.34 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8552,6 +8644,7 @@
 		)
 		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 78.74 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8663,6 +8756,7 @@
 		)
 		(property "Description" "11.5K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 100.33 40.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8926,9 +9020,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 199.39 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8937,8 +9030,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 199.39 38.1 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9072,6 +9166,7 @@
 		)
 		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 102.87 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9150,7 +9245,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 16V"
 			(at 166.9542 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9174,6 +9269,39 @@
 		)
 		(property "Datasheet" ""
 			(at 163.957 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$2.59 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Murata"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "ECASD61C107M012KA0"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9215,7 +9343,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Capacitor, SP-Cap, 100u, 6.3V, 15mR ESR"
+		(property "Part Description" "Cap 100uF 16V polymer Al, 7343, 12mOhm ESR"
 			(at 163.957 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9821,7 +9949,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100uF 16V"
 			(at 255.7272 39.243 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9854,6 +9982,39 @@
 				)
 			)
 		)
+		(property "Price" "$0.67 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Wurth Elektronik"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "875105344010"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 252.73 38.1 0)
 			(show_name no)
@@ -9875,7 +10036,7 @@
 				)
 			)
 		)
-		(property "Part Description" "  CAP ALUM POLY 100UF 20% 16V SMD"
+		(property "Part Description" "Cap 100uF 16V polymer Al, 6.3x5.8mm can, 20mOhm ESR"
 			(at 252.73 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10032,9 +10193,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 149.86 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10043,8 +10203,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 149.86 173.99 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10267,9 +10428,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 140.97 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10278,8 +10438,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 140.97 173.99 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10424,6 +10585,7 @@
 		)
 		(property "Description" "18.7K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 100.33 25.4 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10689,6 +10851,7 @@
 		)
 		(property "Description" "4.99K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 171.45 59.69 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10800,9 +10963,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 64.77 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10811,8 +10973,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 64.77 177.8 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10948,6 +11111,7 @@
 		)
 		(property "Description" "100k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 163.83 40.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11061,6 +11225,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 44.45 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11231,6 +11439,7 @@
 		)
 		(property "Description" "13.3K 1% +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 78.74 39.37 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11418,9 +11627,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 130.81 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11429,8 +11637,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 130.81 173.99 0)
+		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

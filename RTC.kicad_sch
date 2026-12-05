@@ -2453,9 +2453,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 215.9 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2464,8 +2463,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 215.9 57.15 0)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2603,9 +2603,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 184.15 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2614,8 +2613,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 184.15 49.53 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2747,9 +2747,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 201.93 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2758,8 +2757,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 201.93 49.53 0)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3682,6 +3682,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 60.96 60.96 0)
 			(show_name no)
@@ -3703,7 +3714,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "GRM1555C1H6R8DA01D"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3714,7 +3725,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "Murata"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3725,7 +3736,7 @@
 				)
 			)
 		)
-		(property "Part Description" ""
+		(property "Part Description" "Cap 6.8pF 50V C0G 0402"
 			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4222,6 +4233,17 @@
 				)
 			)
 		)
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 60.96 50.8 0)
 			(show_name no)
@@ -4243,7 +4265,7 @@
 				)
 			)
 		)
-		(property "Field6" ""
+		(property "Field6" "GRM1555C1H6R8DA01D"
 			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4254,7 +4276,7 @@
 				)
 			)
 		)
-		(property "Field7" ""
+		(property "Field7" "Murata"
 			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4265,7 +4287,7 @@
 				)
 			)
 		)
-		(property "Part Description" ""
+		(property "Part Description" "Cap 6.8pF 50V C0G 0402"
 			(at 60.96 50.8 0)
 			(hide yes)
 			(show_name no)

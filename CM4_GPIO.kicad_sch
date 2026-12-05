@@ -17466,9 +17466,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 231.14 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17477,8 +17476,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 231.14 125.73 0)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17616,9 +17616,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 40.64 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17627,8 +17626,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 40.64 237.49 0)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18973,9 +18973,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 364.49 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18984,8 +18983,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 364.49 77.47 0)
+		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19128,9 +19128,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 364.49 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19139,8 +19138,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 364.49 82.55 0)
+		(property "Price" "$0.25 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19437,9 +19437,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 124.46 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19448,8 +19447,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 124.46 34.29 0)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21446,6 +21446,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 193.04 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -21460,16 +21471,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 193.04 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21548,9 +21549,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 157.48 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21559,8 +21559,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 157.48 67.31 0)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22896,6 +22897,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 196.85 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -22954,16 +22965,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 196.85 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23273,6 +23274,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.20 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Resistor 1M 1210 1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KOA Speer"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RK73H2ETTD1004F"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 372.11 87.63 0)
 			(show_name no)
@@ -23353,6 +23398,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 201.93 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -23367,16 +23423,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 201.93 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23455,6 +23501,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 270.51 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -23469,16 +23526,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 270.51 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23557,6 +23604,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 196.85 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -23615,16 +23672,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 196.85 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23933,6 +23980,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.16 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "0 ohm jumper 1210"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KOA Speer"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RK73Z2ETTD"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 21.59 130.81 0)
 			(show_name no)
@@ -24004,6 +24095,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 360.68 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24701,9 +24836,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 241.3 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24712,8 +24846,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 241.3 107.95 0)
+		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25166,6 +25301,7 @@
 		)
 		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 278.13 193.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26978,6 +27114,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 328.93 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -27036,16 +27182,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 328.93 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27198,9 +27334,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 121.92 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27209,8 +27344,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 121.92 209.55 0)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27426,6 +27562,50 @@
 				)
 			)
 		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 372.11 93.98 0)
 			(show_name no)
@@ -27506,6 +27686,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 170.18 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -27520,16 +27711,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 170.18 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27610,6 +27791,7 @@
 		)
 		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 274.32 193.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27813,6 +27995,7 @@
 		)
 		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
 			(at 270.51 237.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27935,9 +28118,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 147.32 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27946,8 +28128,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 147.32 85.09 0)
+		(property "Price" "$0.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28360,6 +28543,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 231.14 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -28374,16 +28568,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 231.14 242.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30419,6 +30603,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 341.63 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -30455,16 +30649,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 341.63 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31218,6 +31402,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 278.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -31232,16 +31427,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 278.13 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

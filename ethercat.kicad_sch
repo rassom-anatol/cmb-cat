@@ -8049,6 +8049,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 220.98 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -8085,16 +8095,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 220.98 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8173,6 +8173,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 270.51 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -8209,16 +8219,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 270.51 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8288,6 +8288,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 156.21 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8377,6 +8421,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 68.58 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -8391,16 +8446,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 68.58 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8783,6 +8828,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 91.44 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -8797,16 +8853,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 91.44 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9354,6 +9400,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 78.74 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -9390,16 +9446,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.74 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9554,6 +9600,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 264.16 223.52 0)
 			(show_name no)
@@ -9634,6 +9724,17 @@
 				)
 			)
 		)
+		(property "Description" "12k1 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 288.29 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -9648,16 +9749,6 @@
 		(property "Field6" "RK73H1ETTP1212F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "12k1 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 288.29 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9703,7 +9794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 16V"
 			(at 104.52 34.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9727,6 +9818,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.14 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1uF 16V X7R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Murata"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "GRM21BR71C105KA01L"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10200,6 +10335,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 356.87 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -10236,16 +10381,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 356.87 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10784,6 +10919,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 243.84 223.52 0)
 			(show_name no)
@@ -10864,6 +11043,17 @@
 				)
 			)
 		)
+		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 398.78 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -10878,16 +11068,6 @@
 		(property "Field6" "RK73H1ETTP2001F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 398.78 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11055,7 +11235,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 16V"
 			(at 171.83 30.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11079,6 +11259,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 168.91 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.14 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1uF 16V X7R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Murata"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "GRM21BR71C105KA01L"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11168,6 +11392,17 @@
 				)
 			)
 		)
+		(property "Description" "499R +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 101.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -11204,16 +11439,6 @@
 		(property "Field6" "RC0402FR-07499RL"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "499R +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 101.6 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12141,6 +12366,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 274.32 223.52 0)
 			(show_name no)
@@ -12373,6 +12642,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 281.94 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -12409,16 +12688,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 281.94 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12497,6 +12766,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 38.1 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -12511,16 +12791,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 38.1 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12751,6 +13021,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 302.26 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -12765,16 +13046,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 302.26 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12853,6 +13124,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 200.66 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -12889,16 +13170,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 200.66 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12977,6 +13248,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 326.39 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -13013,16 +13294,6 @@
 		(property "Field6" "LTST-C191KSKT"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 326.39 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13329,6 +13600,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.20 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Resistor 1M 1210 1%"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KOA Speer"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "RK73H2ETTD1004F"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 148.59 227.33 0)
 			(show_name no)
@@ -13376,7 +13691,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 16V"
 			(at 71.5 34.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13400,6 +13715,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 68.58 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.14 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1uF 16V X7R 0805"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Murata"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "GRM21BR71C105KA01L"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13641,6 +14000,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 317.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -13655,16 +14025,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 317.5 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13743,6 +14103,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 293.37 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -13779,16 +14149,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 293.37 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13867,6 +14227,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 97.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -13881,16 +14252,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 97.79 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13969,6 +14330,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 304.8 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.17 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -14027,16 +14398,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 304.8 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14115,6 +14476,17 @@
 				)
 			)
 		)
+		(property "Description" "270R +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 312.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -14151,16 +14523,6 @@
 		(property "Field6" "RK73H1ETTP1001F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "270R +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 312.42 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14239,6 +14601,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 96.52 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -14275,16 +14647,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14363,6 +14725,17 @@
 				)
 			)
 		)
+		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 407.67 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -14377,16 +14750,6 @@
 		(property "Field6" "RK73H1ETTP2001F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 407.67 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14465,6 +14828,17 @@
 				)
 			)
 		)
+		(property "Description" "1k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 342.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -14479,16 +14853,6 @@
 		(property "Field6" "RK73H1ETTP1001F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 342.9 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15102,6 +15466,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 342.9 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -15138,16 +15512,6 @@
 		(property "Field6" "LTST-C191KGKT"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 342.9 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15378,6 +15742,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 248.92 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -15414,16 +15788,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 248.92 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15493,6 +15857,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 68.58 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15660,6 +16068,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 260.35 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -15696,16 +16114,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 260.35 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15784,6 +16192,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 285.75 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -15798,16 +16217,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 285.75 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16029,6 +16438,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 48.26 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16346,6 +16799,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 22nF 50V X7R 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10B223KB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 80.01 223.52 0)
 			(show_name no)
@@ -16571,6 +17068,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 148.59 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16812,6 +17353,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 48.26 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -16826,16 +17378,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 48.26 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17420,6 +17962,17 @@
 				)
 			)
 		)
+		(property "Description" "1k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 326.39 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -17434,16 +17987,6 @@
 		(property "Field6" "RK73H1ETTP1001F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 326.39 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17522,6 +18065,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 231.14 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -17558,16 +18111,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17722,6 +18265,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 254 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -17736,16 +18290,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 254 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17815,6 +18359,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17904,6 +18492,50 @@
 				)
 			)
 		)
+		(property "Price" "$1.55 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 1nF 2kV X7R 1206 - chassis isolation"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "KEMET"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "C1206C102KGRACTU"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 356.87 219.71 0)
 			(show_name no)
@@ -17975,6 +18607,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 38.1 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18311,6 +18987,17 @@
 				)
 			)
 		)
+		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
+			(at 80.01 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -18325,16 +19012,6 @@
 		(property "Field6" "RK73Z1ETTP"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0 ohm jumper, 0402, AEC-Q200 thick film"
-			(at 80.01 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19018,6 +19695,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 58.42 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -19032,16 +19720,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 58.42 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19272,6 +19950,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 264.16 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -19286,16 +19975,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 264.16 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19450,6 +20129,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 274.32 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -19464,16 +20154,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 274.32 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19704,6 +20384,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 470pF 50V C0G 0402"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Murata"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "GRM1555C1H471JA01D"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 179.07 29.21 0)
 			(show_name no)
@@ -19784,6 +20508,17 @@
 				)
 			)
 		)
+		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 334.01 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -19798,16 +20533,6 @@
 		(property "Field6" "RK73H1ETTP1002F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 334.01 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20038,6 +20763,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 33.02 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -20074,16 +20809,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20240,6 +20965,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 312.42 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.15 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -20276,16 +21011,6 @@
 		(property "Field6" "LTST-C191KGKT"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 312.42 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20440,6 +21165,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 111.76 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -20476,16 +21211,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 111.76 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20944,6 +21669,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 22nF 50V X7R 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10B223KB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 285.75 223.52 0)
 			(show_name no)
@@ -21100,6 +21869,50 @@
 				)
 			)
 		)
+		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Cap 10pF 50V C0G 0603"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Samsung"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "CL10C100JB8NNNC"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 58.42 223.52 0)
 			(show_name no)
@@ -21180,6 +21993,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 189.23 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "TAIYO YUDEN"
 			(at 0 0 0)
 			(hide yes)
@@ -21216,16 +22039,6 @@
 		(property "Field4" "Digikey"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 189.23 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21304,6 +22117,17 @@
 				)
 			)
 		)
+		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
+			(at 243.84 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Field7" "KOA Speer"
 			(at 0 0 0)
 			(hide yes)
@@ -21318,16 +22142,6 @@
 		(property "Field6" "RK73H1ETTP49R9F"
 			(at 0 0 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "49R9 +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 243.84 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
