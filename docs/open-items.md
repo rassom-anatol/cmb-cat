@@ -555,6 +555,17 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   internal pulls - *"these inputs must be connected to either VCC or VSS"* - unlike onsemi's
   CAT24C32. WP is on jumper JP1 with R16
 - J20 (30-way FFC) replaced by J21 (FH12-24S-0.5SH(55))
+- EtherCAT MDI pair polarity corrected on both ports, 2026-12-05. Every pair reached the
+  connector inverted: the LAN9252's positive output arrived on the pin documented as negative
+  (`TXPA` -> `J18.2` = TX-, and the same for TXN/RXP/RXN on both ports). Harmless across the
+  transformer, which is why it survived earlier review — the inversion only shows up when you
+  carry the trace through to the connector pinout, where the mating cable fixes polarity and
+  there is no standard to fall back on for a custom 5-pin JST. Fixed at the PHY side by
+  swapping which net lands on pins 1/3 and 6/8 of T1 and T2, leaving J18/J19 untouched.
+  Verified end to end: `TXPA -> T1.1 (TD+) ~ T1.16 (TX+) -> J18.1 (TX+)` and equivalently for
+  all eight pairs. Exactly 16 nets changed, U16's own pins never moved, centre taps untouched,
+  and the swapped terminations are identical parts (49R9, 10p 50V), so the swap is symmetric.
+  Pulse's own KiCad symbol, downloaded afterwards, confirms the pin names the finding rested on
 - EtherCAT magnetics `TG110-E050N5xx` (NRND) replaced by Pulse `HX1188NLT`. Pin functions map
   1:1 and the netlist is byte-identical across the swap, so no rewiring was needed — verified
   against Pulse drawing PS-2005.001-G rev H sheet 2, which marks pins 9-11/14-16 as the media

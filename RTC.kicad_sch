@@ -3337,9 +3337,8 @@
 				)
 			)
 		)
-		(property "Price" "$0.86 @ qty 1 (Digikey, Dec 2026)"
-			(at 0 0 0)
-			(hide yes)
+		(property "Description" ""
+			(at 67.818 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3348,8 +3347,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 67.818 55.372 0)
+		(property "Price" "$0.86 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3986,6 +3986,17 @@
 				)
 			)
 		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 29.21 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.35 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -4021,17 +4032,6 @@
 		)
 		(property "Field6" "SM02B-GHS-TB"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 29.21 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4110,6 +4110,17 @@
 				)
 			)
 		)
+		(property "Description" "Real-Time Clock, I2C, Battery Backup, TDFN-8"
+			(at 91.44 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$1.01 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -4145,17 +4156,6 @@
 		)
 		(property "Field6" "MCP7940NT-I/MNY"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Real-Time Clock, I2C, Battery Backup, TDFN-8"
-			(at 91.44 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

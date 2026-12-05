@@ -23541,6 +23541,17 @@
 				)
 			)
 		)
+		(property "Description" "I2C Serial EEPROM, 32Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
+			(at 387.35 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$0.46 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -23576,17 +23587,6 @@
 		)
 		(property "Field6" "24LC32A-I/SN"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "I2C Serial EEPROM, 32Kb, DIP-8/SOIC-8/TSSOP-8/DFN-8"
-			(at 387.35 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27434,6 +27434,17 @@
 				)
 			)
 		)
+		(property "Description" "8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-16"
+			(at 255.27 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$2.66 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -27469,17 +27480,6 @@
 		)
 		(property "Field6" "PCA9538BS,118"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "8-bit I/O expander, I2C / SMBus interface, interrupt and reset pins, VQFN-16"
-			(at 255.27 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
