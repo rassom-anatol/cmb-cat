@@ -64,7 +64,9 @@ def lookup(mpn):
             if price: break
         if price is None:
             price = p.get("UnitPrice")
+        marketplace = any(v.get("MarketPlace") for v in p.get("ProductVariations", []))
         return {"mpn": mpn, "status": "FOUND",
+                "marketplace": marketplace,
                 "mfr": (p.get("Manufacturer") or {}).get("Name"),
                 "stock": p.get("QuantityAvailable"),
                 "lifecycle": ((p.get("ProductStatus") or {}).get("Status")),
@@ -84,8 +86,9 @@ if __name__ == "__main__":
     for i, m in enumerate(mpns):
         r = lookup(m); out.append(r)
         if r["status"] == "FOUND":
+            mk = " [MARKETPLACE]" if r.get("marketplace") else ""
             print(f"  {'OK ':4} {m:28} stock={r['stock'] or 0:>8}  {str(r['lifecycle'])[:10]:10} "
-                  f"${r['price1']}  {r['mfr']}")
+                  f"${r['price1']}  {r['mfr']}{mk}")
         else:
             print(f"  {'FAIL':4} {m:28} {r['status']} {r.get('detail','') or r.get('retry','')}")
         time.sleep(0.4)

@@ -11440,7 +11440,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

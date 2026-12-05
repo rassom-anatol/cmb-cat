@@ -8340,7 +8340,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11245,7 +11245,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TG110-E050N5RL"
+		(property "Value" "HX1188NLT"
 			(at 331.216 219.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11269,6 +11269,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 322.58 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$3.73 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "LAN magnetics 10/100 1:1 single port SMD, -40/+85C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Pulse Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "HX1188NLT"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11535,7 +11579,7 @@
 				)
 			)
 		)
-		(property "Price" "$0.10 @ qty 1 (Digikey, Dec 2026)"
+		(property "Price" "$0.11 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11557,7 +11601,7 @@
 				)
 			)
 		)
-		(property "Field7" "YAGEO"
+		(property "Field7" "Panasonic Industry"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -11568,7 +11612,7 @@
 				)
 			)
 		)
-		(property "Field6" "RC0402FR-07499RL"
+		(property "Field6" "ERJ-2RKF4990X"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -17296,7 +17340,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -17675,7 +17719,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TG110-E050N5RL"
+		(property "Value" "HX1188NLT"
 			(at 125.73 219.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17699,6 +17743,50 @@
 		)
 		(property "Datasheet" "~"
 			(at 116.84 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "$3.73 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "LAN magnetics 10/100 1:1 single port SMD, -40/+85C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Pulse Electronics"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "HX1188NLT"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18755,7 +18843,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)

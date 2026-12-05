@@ -22264,7 +22264,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at -10.16 2.54 0)
 			(hide yes)
 			(show_name no)
@@ -25701,7 +25701,7 @@
 				)
 			)
 		)
-		(property "Field6" "1812HC102KAT2A"
+		(property "Field6" "1812HC102KAT1A"
 			(at -15.24 0 0)
 			(hide yes)
 			(show_name no)
