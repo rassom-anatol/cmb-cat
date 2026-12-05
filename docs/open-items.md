@@ -428,6 +428,49 @@ EOF
 sheet that has it before changing a `lib_id` or placing a new power symbol type.
 
 
+## BOM completion — paused 2026-11-29, needs a distributor API key
+
+**State.** 194 components. All but two have a footprint (`J5` USB-C and `SW1` SPDT are
+waiting on part numbers). 63 parts have MPNs from this session; **69 parts / 36 groups
+still have none.**
+
+**Resistors are standardised on KOA** (one manufacturer, as requested), extending the
+RK73H1E series already used for R52/R53. Scheme verified before use:
+`RK73H1ETTP<EIA 4-digit>F`, AEC-Q200 thick film 1% 1/10W; 0 ohm is a different series,
+`RK73Z1ETTP`.
+
+**The open risk: availability is almost entirely unverified.** Of the 14 KOA values
+assigned, exactly one is confirmed in stock (`RK73H1ETTP1212F`, 12k1, 84.5k at Digikey)
+and one is confirmed **absent** (`RK73H1ETTP2982F`, 29.8k — correct code, not carried).
+R24's MPN was cleared and flagged rather than left as a plausible but unstockable number.
+The other twelve are scheme-derived only. A 1-in-2 failure rate in the sample means the
+rest cannot be assumed.
+
+**Why it stalled.** Bulk availability checking needs a distributor API:
+- Digikey web fetch works once then returns 403 (rate limited)
+- `lib_check_stock_availability` queries only the JLCPCB/LCSC catalogue, which has no KOA
+- Web search cannot resolve individual part numbers reliably
+
+**To resume**, put these in `cmb-cat/.env` (gitignored) and source it:
+```
+DIGIKEY_CLIENT_ID=...        # developer.digikey.com -> My Apps -> Create App
+DIGIKEY_CLIENT_SECRET=...    # Product Information v4, OAuth "Client Credentials"
+MOUSER_SEARCH_API_KEY=...    # mouser.com -> My Account -> APIs -> Manage (needs approval)
+```
+Then: re-verify the 12 unproven KOA values first, since they are already written into the
+schematic; then work the remaining 69 parts, Digikey first and Mouser for anything Digikey
+does not carry. Record MPN and manufacturer only — the user does not want distributor
+order numbers.
+
+**Decisions already made** (do not re-ask): bulk caps C19/C20/C21 are polymer aluminium
+16 V; LEDs D8 green, D9 yellow, D10 green, D3 blue; H1-H4 and JP1 are board features and
+are excluded from the BOM with no part number.
+
+**Still needing a decision:** ferrite bead current rating (FB1/FB3/FB4/FB5, 220R@100M);
+dielectric and voltage for the 10p, 22n, 1u, 100p, 470p and 6.8pF capacitors; and part
+numbers for `J5` and `SW1`, which gate their footprints.
+
+
 ## Open decisions
 
 **Current limiting on the 3.3 V going out to the FFC.** U12 (RT9742SNGV) was removed: the
