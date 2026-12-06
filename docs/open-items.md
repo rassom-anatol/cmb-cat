@@ -336,6 +336,26 @@ Panasonic datasheet, then match a `Capacitor_SMD:CP_Elec_<diameter>x<height>` fo
 Compare against the OS-CON recommended pattern — the pad gap on polymer aluminium parts is
 sometimes tighter than the generic electrolytic pattern.
 
+**Target operating range is -20 C to +85 C** (decided 2026-12-05). Standard CM4 and JST GH
+connectors both clear it, so no part change is needed for temperature. Full industrial
+-40 C would have required a CM4 `ET` variant (-40/+85, +$15-20) and a different connector
+family for J6/J18/J19 -- GH is -25 C across the whole series.
+
+**Is +85 C the ambient or the component ceiling?** This is the open half of the decision.
+About 30 parts are rated to exactly +85 C and nothing on the board goes higher: CM4,
+LAN9252, HX1188NLT, both 24LC32s, both crystals, MCP7940N, PCA9538BS, MUN12AD01-SH,
+TPD4EUSB30, J10, J22, all 7 LEDs, TUSB320, and 14 of the ceramics. If +85 is the *ambient*
+spec then every one of them is over its rating once self-heating is counted, and the CM4
+throttles at 80 C junction well before that. If it is the component ceiling, the usable
+ambient is more like +60 to +70 C. Settle this before the fan/fanless call below -- the two
+questions are the same question.
+
+**The 14x `GRM21BR61E106KA73L` (10 uF 25 V) are X5R, -55/+85** -- the only ceramics on the
+board that do not reach +125 C. Bulk decoupling on +3.3 V and +5 V: C36, C40, C47, C49, C51,
+C52, C57-C60, C76, C87, C102, C103. X7R parts exist in the same 0805/10 uF/25 V slot and
+would give the hot end some margin. Everything else (resistors -55/+155, X7R/C0G ceramics,
+TVS, Schottky) is comfortable.
+
 **Measure board power and decide fan or fanless.**
 Run the real workload in the real enclosure at worst-case ambient and watch for throttling.
 Fanless is more reliable — the fan would be the only moving part. If a fan is needed,
