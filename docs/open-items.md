@@ -211,7 +211,7 @@ stock at the time of selection.
 Only these cannot go through it: SPI4 SCLK/MOSI/MISO/CE0_N, SPI6 SCLK/MOSI/MISO/CE0_N/CE1_N
 (MHz rate, and CE must toggle per frame), and SDA0/SCL0 (the bus that reaches the expander
 cannot bootstrap itself). `CTRL_ENABLE` and `CMC301_SLEEP_N` moved to the CMC301 expander,
-mirroring what U11 does for CMC101. `SPI4_CE1_N` is not needed on the FFC at all - it goes
+mirroring what U3 does for CMC101. `SPI4_CE1_N` is not needed on the FFC at all - it goes
 to GPIO25, allocated to the TMC8100, which lives on CMB-CAT.
 
 `CTRL_STATUS` was kept as a dedicated conductor: per the TMC6460 errata the part clears
@@ -281,25 +281,51 @@ the old `GPIO22` / `GPIO26` labels in the GUI if you want the warnings gone.
 
 ---
 
-## I2C GPIO expander (U11, PCA9538BS)
+## I2C GPIO expander (U3, PCAL6416AHF) — replaced U11/PCA9538BS on 2026-12-05
 
-Was placed with power and I2C only. Now also wired:
+16-bit, HWQFN24, 0x20. Swapped because the PCA9538's 8 I/O were full and two more signals
+needed homes: `CMC301_INT`, and an output to reset the LAN9252 independently of the CM4.
+`PCA9539BS` — the natural 16-bit sibling in the same package — is **Obsolete**.
 
-- `A0` (15) and `A1` (16) to GND, giving **0x70** as `docs/i2c-address-map.md` specifies
-- `RESET` (1) from `nEXTRST`
-- `INT` (11) to `EXP_INT` with `R58` (10k) pull-up — open-drain, so the pull-up is required
-- `IO0` (2) drives `CMC301_SLEEPN`
+As wired and verified against the netlist:
 
-**IO0-IO6 are now assigned** to CMC101 control: `CMC101_ENABLE`, `CMC101_STATUS`,
-`CMC101_FAULT`, `CMC101_FAN`, `CMC101_STO_WDO_N`, `CMC101_RST_N`, and `CMC301_RST_N`. IO7 is
-free.
+| Pin | Net | | Pin | Net |
+|---|---|---|---|---|
+| P0_0 (1) | `CMC101_ENABLE` | | P1_0 (10) | `CMC301_RST_N` |
+| P0_1 (2) | `CMC101_STATUS` | | P1_1 (11) | `CMC301_STO_WDO_N` |
+| P0_2 (3) | `CMC101_FAULT` | | P1_2 (12) | `CMC301_INT` |
+| P0_3 (4) | `CMC101_FAN` | | P1_3–P1_7 | spare |
+| P0_4 (5) | `CMC101_RST_N` | | ADDR (18) | GND → 0x20 |
+| P0_5 (6) | `CMC101_STO_WDO_N` | | RESET (24) | `EXT_RST_N` |
+| P0_6 (7) | no-connect | | INT (22) | `GPIO22`, R58 10k pull-up |
+| P0_7 (8) | `ECAT_RESET` | | VDD(P) 21 / VDD(I2C) 23 | +3.3V, C18 + C30 |
 
-The PCA9538 has no internal pull-downs on its I/Os. Configure IO7 as an output in firmware
-rather than leaving it floating as an input.
+**`R21`/`R23` (10k) pull `CMC101_RST_N` and `CMC301_RST_N` down.** At POR the expander pins
+are high-Z inputs, so both daughterboards are held in reset until firmware releases them —
+the right default for boards that drive motors.
 
-**`EXP_INT` has no destination.** Every CM4 GPIO is allocated, so the expander is polled over
-I2C by default. That is fine for housekeeping. If you want a real interrupt it has to share
-an existing line or displace something in `cm4-pin-plan.xlsx`.
+**The LAN9252 reset path.** `P0_7` → `ECAT_RESET` → `R74` 10k pull-up → `U17` (SN74LVC1G07,
+open-drain) → `ECAT_RST` → `R73` 10k pull-up → `U16.11`. The buffer is not optional: LAN9252
+`RST#` is open-drain **bidirectional** (it is driven low by the chip's own POR *and* by an
+EtherCAT master reset command), so a push-pull expander output on that node would contend.
+The pull-up on `ECAT_RESET` is also not optional — PCAL6416A powers up with the configuration
+register at 0xFF (all inputs) and the pull enable register at 0x00 (pulls off), so without it
+the buffer input floats out of reset.
+
+> An earlier revision had all six nodes on one net. That shorted the buffer's input to its own
+> output, making a latch: the LAN9252's POR pulls `RST#` low, the buffer then holds it low
+> after the chip releases, and the board never leaves EtherCAT reset. Fixed by splitting into
+> `ECAT_RESET` and `ECAT_RST`.
+
+**Spare I/O.** P1_3–P1_7 are unconnected and raise five `pin_not_connected` ERC errors. At POR
+the pulls are disabled, so a floating input will toggle and assert `INT`. Set the spares as
+outputs driven low during init, and add no-connect flags in the schematic.
+
+**Do not route `PGOOD_3V3` here.** The expander is powered from the rail PGOOD monitors, so
+the one failure it exists to report also kills the reporter — and the host already learns the
+same thing from every carrier I2C device going NAK. `PGOOD` is correctly used already: it
+sinks `D1` (red) through `R12` (1k) from **+5V**, a domain that survives the failure. The two
+orphaned `PGOOD_3V3` sheet pins should simply be deleted.
 
 > **`nRTC_INT` is pulled up to +5 V, not 3.3 V.** `R19` (510k) on `RTC.kicad_sch` references
 > `+5V`, so that net idles at 5 V. Feeding it to any 3.3 V input — the expander included —
@@ -307,9 +333,8 @@ an existing line or displace something in `cm4-pin-plan.xlsx`.
 > 510k so nothing is damaged, but it is wrong. Re-reference `R19` to `+3.3V` before using
 > this signal.
 
-**U11 sits off the 1.27 mm grid** at (193.294, 133.35), so its pins and anything wired to
-them are off-grid too. That is part of the project's 239 `endpoint_off_grid` warnings and
-pre-dates this work; nudging the symbol onto the grid would need its wires redrawn.
+See `docs/i2c-address-map.md` for the address constraint the swap introduced: PCAL64xx parts
+answer only at 0x20/0x21, so CMC301's expander choice is still open.
 
 ---
 
@@ -343,7 +368,7 @@ family for J6/J18/J19 -- GH is -25 C across the whole series.
 
 **Is +85 C the ambient or the component ceiling?** This is the open half of the decision.
 About 30 parts are rated to exactly +85 C and nothing on the board goes higher: CM4,
-LAN9252, HX1188NLT, both 24LC32s, both crystals, MCP7940N, PCA9538BS, MUN12AD01-SH,
+LAN9252, HX1188NLT, both 24LC32s, both crystals, MCP7940N, PCAL6416AHF, MUN12AD01-SH,
 TPD4EUSB30, J10, J22, all 7 LEDs, TUSB320, and 14 of the ceramics. If +85 is the *ambient*
 spec then every one of them is over its rating once self-heating is counted, and the CM4
 throttles at 80 C junction well before that. If it is the component ceiling, the usable
@@ -616,7 +641,10 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 - VBUS connected end to end - J5's four USB-C VBUS pins now reach U13 pin 2 (TPS2121 IN2)
   through C40/D7/R30. The board previously could not be powered over USB-C at all; only J4
   worked, and the USB-C VBUS pins fed nothing but R15, a 900k sense resistor into VBUS_DET
-- PGOOD_3V3 routed from U7 pin 3 to U11 pin 10 (PCA9538 IO7)
+- PGOOD_3V3 routed from U7 pin 3 to U11 pin 10 (PCA9538 IO7) — **later reversed**: U11 was
+  replaced by U3, and routing PGOOD to an expander powered off the rail it monitors is
+  pointless. PGOOD now only sinks D1 through R12 from +5V. The two orphaned `PGOOD_3V3`
+  sheet pins are left over from this and should be deleted
 - R72 (0R, DNP) inserted between the CM4's +3.3v outputs (Module1 84/86) and the board
   +3.3V rail, removing the power-output conflict against U7's VOUT
 - C81/C82 18 pF -> 15 pF to match the ABM8's 10 pF CL; Note 32's three conditions confirmed

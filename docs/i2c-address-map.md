@@ -21,8 +21,8 @@ Addresses below are **7-bit**.
 | **0x64** | ATSHA204A | CMB-CAT | config-zone default `0xC8` |
 | **0x65** | ATSHA204A | CMC101 | **must be reprogrammed** — see below |
 | **0x6F** | MCP7940N RTC (U20) | CMB-CAT | fixed, not changeable |
-| **0x70** | PCA9538 I/O expander | CMB-CAT | A1=0, A0=0 |
-| **0x71** | PCA9538 I/O expander | CMC301 | A1=0, A0=1 |
+| **0x20** | PCAL6416A I/O expander (U3) | CMB-CAT | ADDR tied to GND |
+| 0x21 | *(the only other PCAL64xx address)* | CMC301? | see the constraint below — **undecided** |
 
 ---
 
@@ -38,9 +38,24 @@ inputs must be connected to either VCC or VSS."* Unlike onsemi's CAT24C32, which
 down internally, a floating pin on a 24LC32 gives an undefined address. U10's A0/A1/A2 are
 tied to GND through R67 (0R) giving 0x50; U18's are tied directly.
 
-**PCA9538 has only two address pins**, giving four addresses (0x70–0x73). Two are used.
-If a third expander is ever needed, 0x72 and 0x73 remain; beyond that, the PCA9538A variant
-occupies 0x74–0x77. TCA9534 would have given three address pins and eight addresses.
+**The PCAL6416A has only ONE address pin — this is now the tightest constraint on the bus.**
+Its address is `0100 00[ADDR]`, so **0x20 or 0x21 and nothing else**. The 8-bit sibling
+PCAL6408A uses the *same* two addresses, so dropping to it saves nothing here.
+
+CMB-CAT's U3 takes 0x20. If CMC301 also fits a PCAL64xx part it must take 0x21, and the
+stack then has **no address left for a third expander, ever** — including one on CMC101,
+whose six control signals currently run through CMB-CAT's U3.
+
+This is a regression against the old plan: the PCA9538 it replaced had two address pins and
+four addresses (0x70–0x73), two of them spare. Options if headroom is wanted on CMC301:
+
+| Part | I/O | Addresses | Note |
+|---|---|---|---|
+| TCA9555PWR | 16 | 0x20–0x27 | 0x22–0x27 free alongside U3; second part number |
+| TCA9554APWR | 8 | 0x38–0x3F | wholly separate block, 8 addresses |
+| PCAL9555APW | 16 | 0x20–0x27 | right part — same Agile I/O *and* 3 address pins — but only ~300 in stock, unusable for production |
+
+**0x70–0x77 is now entirely free**, since no PCA9538 remains in the design.
 
 **ATSHA204A has no address pins.** The address is the `I2C_Address` byte in the config zone,
 default `0xC8` (7-bit 0x64), with six bits programmable. Two parts on the same bus therefore
@@ -54,7 +69,8 @@ collide at 0x64 until one is reprogrammed.
 
 ## Free addresses
 
-0x52, 0x53, 0x54, 0x55 (EEPROM range) · 0x72, 0x73 (expander range) · 0x74–0x77 (if PCA9538A used)
+0x52, 0x53, 0x54, 0x55 (EEPROM range) · **0x70–0x77 (whole PCA9538/9538A range, now unused)**
+· 0x21 (second and last PCAL64xx address)
 
 ---
 
@@ -76,3 +92,16 @@ arrangement. Freeing 0x51 was a side effect.
 `VBATEN` (RTCWKDAY 03h bit 3) **must be set in firmware** or battery backup never engages —
 the hardware switchover is automatic but the VBAT input is disabled by default. This belongs
 in the production test: pull power, restore, confirm time was kept.
+
+---
+
+## Changed 2026-12-05
+
+CMB-CAT's expander moved **PCA9538BS @ 0x70 → PCAL6416AHF @ 0x20** (U11 → U3). Reasons:
+8 I/O were full and two more signals needed homes (`CMC301_INT`, and an output to drive the
+LAN9252 reset independently of the CM4); `PCA9539BS`, the natural 16-bit sibling in the same
+HVQFN package, is **Obsolete**; and PCAL6416A adds an interrupt mask and input latch, which
+matter for `CMC301_INT`.
+
+The cost is the address constraint above — 0x20/0x21 is the whole family, where the PCA9538
+had four. Settle CMC301's expander before committing the CMC301 schematic.
