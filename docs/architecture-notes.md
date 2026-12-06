@@ -29,3 +29,24 @@ Comments are kept out of the `.mmd` because the visual editor collapses a leadin
   free because CSI1/DSI1 are unused.
 - USB-C is **dual role** — device mode is the only `rpiboot` recovery path once
   microSD is gone.
+
+### The USB-C connector: settled 2026-12-05, asked twice
+
+**It is USB 2.0 data and a live 5 V power input. Not USB3, and not micro-B.**
+
+- **No USB3.** It would need a VL805 on the PCIe lane, and PCIe is dropped — see
+  `component-notes.md`. All eight SuperSpeed pins and both SBU pins on `J5` are
+  unconnected, which is why the part is a 16-pin USB 2.0 receptacle (GCT `USB4105-GF-A`)
+  and not the 24-pin symbol originally placed. The 24-pin symbol in the schematic is the
+  likely source of the "didn't we pick USB3?" impression; nothing was ever wired to it.
+  Note that even GCT's "24 contact" parts are *16 + 8 dummy* — USB 2.0 in a 24-position
+  shell. A real USB 3.x receptacle is a different part again.
+- **Not micro-B, because VBUS is a power path.** `J5` VBUS feeds `U13.2`, the TPS2121's
+  second input, and `R24` (31.6 k) sets the mux limit at **3.5 A**. A micro-B receptacle is
+  rated around 1.8 A and BC1.2 charging tops out near 1.5 A — well under a loaded CM4 plus
+  carrier. USB-C keeps USB a usable supply rather than a bench-only one. The board had a
+  micro-B before commit `c96637a` replaced it.
+- **The cost of that choice** is the supporting cast USB-C requires: `U6` TUSB320 CC logic
+  (I2C 0x60), `R15` 900 k `VBUS_DET`, and the `PORT`/`ADDR` straps. Going back to micro-B
+  would delete all of those and hand back a real ID pin, but would cap USB power at roughly
+  half what the mux is set for. If USB is ever redefined as bench-only, that trade reopens.

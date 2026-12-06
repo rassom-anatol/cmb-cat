@@ -140,6 +140,8 @@ incremental cost of using it is one magjack and four differential pairs.
   isolation magnetics, so the magjack stays, and you have added a chip, board area, and a
   downgrade from gigabit to USB2-limited throughput.
 - **USB3 remains unavailable** — it needs the PCIe lane for a VL805, and PCIe is dropped.
+  The USB-C is therefore USB 2.0 data plus a 5 V power input; see the USB-C section in
+  `architecture-notes.md` for why it is neither USB3 nor micro-B.
 - **USB gadget mode is an addition, not a replacement.** The USB-C is already present for
   `rpiboot` recovery; device mode gives gadget Ethernet over the same connector for free.
 - If the RJ45's **size or ruggedness** is the real constraint, keep the CM4 Ethernet but
