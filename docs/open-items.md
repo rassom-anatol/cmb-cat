@@ -5,6 +5,26 @@ items already done are listed at the bottom so they aren't re-raised.
 
 ---
 
+## Tooling
+
+**`tools/setfields.py` corrupted sheets on any field containing an escaped quote** - fixed
+2026-12-05, but worth knowing because the failure is silent. It matched properties with
+`"([^"]*)"`, which stops at the `\"` inside a value like `3pin 0.1\" connector`, so the
+replacement orphaned ` connector"` into the file. **Parens still balanced**, so the usual
+structural check passed; only ERC caught it, jumping 5 -> 128 violations with dangling wires
+on sheets that had not been touched. J1 and J3 carried that value; J2 and J7 did not, and
+only J1/J3 broke.
+
+46 fields in this project contain escaped quotes, including the stock `Description` on
+**every power symbol** (`Power symbol creates a global label with name \"GND\"`), so this
+would have fired again. `set_field` now uses a proper KiCad-string pattern, escapes values
+on write, and `balanced()` ignores parens inside strings.
+
+Lesson for any future sheet-editing tool: run ERC and diff the netlist after every scripted
+edit. A paren-balance check is not sufficient - this corruption balanced perfectly.
+
+---
+
 ## Footprints and libraries
 
 **LAN9252 QFN-64 — check the exposed-pad paste subdivision.**
@@ -555,9 +575,34 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 - **U18** (24LC32, EtherCAT config EEPROM) - SOIC-8 is the obvious choice but the field is
   empty, so it will not reach layout.
 - **H3** (MountingHole_Pad on the EtherCAT chassis island) - empty.
-- **J5** (USB-C receptacle) - still no part chosen, so no footprint. Note this gates SW1's
-  usefulness: rpiboot needs USB to a host, so however J5 is made accessible through the
-  enclosure decides whether SW1 needs to be reachable too.
+- **J5** (USB-C receptacle) - part chosen 2026-12-05: **GCT `USB4105-GF-A`**, USB 2.0 16-pin,
+  horizontal top-mount, 5 A, -40/+85 C, 296,283 in stock at $0.80. The design only uses
+  VBUS / CC1 / CC2 / D+- / GND / shield - all four SuperSpeed pairs and both SBU pins are
+  unconnected - so a 16-pin USB 2.0 part is right and the 24-pin receptacle was over-spec.
+  Chosen over the mid-mount sibling `USB4110-GF-A` ($1.27, 243,942) for its **through-hole
+  shield legs**: this is the power and provisioning port, it will see real insertion cycles,
+  and SMD-only USB-C receptacles tear their pads off. Switch to the USB4110 only if height
+  above the board turns out as tight as it did for the RJ45 - it needs a PCB cutout.
+
+  **The footprint is deliberately still unset, because the symbol has to change first.**
+  J5 is currently `Connector:USB_C_Receptacle` (24-pin). It needs
+  `Connector:USB_C_Receptacle_USB2.0_16P`, then
+  `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`. Assigning the
+  16-pin footprint to the 24-pin symbol would leave eight symbol pins with no pads.
+
+  The swap is safe for connectivity - verified pin by pin. Every pin that is wired carries
+  the same number in both symbols (A1/A12/B1/B12 GND, A4/A9/B4/B9 VBUS, A5 CC1, B5 CC2,
+  A6/B6 D+, A7/B7 D-, SH), and in the 16P symbol the GND and VBUS duplicates are stacked as
+  hidden pins so all four power pads still connect. Only the unconnected SuperSpeed pins
+  disappear. Wires will detach on the swap, so this is a GUI job.
+
+  This still gates nothing about SW1 except access: rpiboot needs USB to a host, so however
+  J5 is made reachable through the enclosure decides whether SW1 must be reachable too.
+- **J1, J2, J3, J7** are **footprint patterns only, no orderable part** (decided
+  2026-12-05). `in_bom` is set to `no` on all four and their part fields are cleared, so
+  they drop out of a BOM export the way H1-H4, JP1 and TP3/4/6 already do. The footprints
+  stay (1.27 mm SMD headers). J1 and J3 had a stale `Part Description` of `3pin 0.1"
+  connector` from when they were 2.54 mm parts; that is gone.
 
 **Why `GPIO_VREF` stays on carrier +3.3V.** CM4IO ties it to its `+3.3v`, but in CM4IO that
 net *is* `Module1.84/86` — the reference design has no carrier regulator at all, so it is not
