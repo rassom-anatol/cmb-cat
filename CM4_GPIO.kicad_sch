@@ -10572,9 +10572,9 @@
 		)
 		(uuid "7e469a82-52a7-4eb1-be03-bc9c0642b27e")
 	)
-	(text "EEPROM write protect = Jumper Pins 3-4\n\n"
+	(text "EEPROM write protect"
 		(exclude_from_sim no)
-		(at 74.168 198.12 0)
+		(at 45.466 195.834 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -29242,6 +29242,17 @@
 				)
 			)
 		)
+		(property "Description" "Switch, single pole double throw"
+			(at 133.35 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Price" "$1.33 @ qty 1 (Digikey, Dec 2026)"
 			(at 0 0 0)
 			(hide yes)
@@ -29277,17 +29288,6 @@
 		)
 		(property "Part Description" "Slide switch SPDT 1-pole 2-position, side actuator 1.5mm travel, SMD right-angle, -40/+85C"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 133.35 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29337,7 +29337,7 @@
 				)
 			)
 		)
-		(property "Value" "CK_KMS2xxG"
+		(property "Value" "KMS223GP LFG"
 			(at 71.12 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29369,7 +29369,51 @@
 				)
 			)
 		)
-		(property "Description" "Microminiature SMT Side Actuated, 4.2 x 2.8 x 1.42mm, without pegs, with shield pin"
+		(property "Price" "$1.30 @ qty 1 (Digikey, Dec 2026)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" "Tactile switch SPST-NO, side actuated, SMD right-angle gull wing, 200gf, 4.2 x 2.8 x 1.42mm, -40/+125C"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" "Littelfuse/C&K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" "KMS223GP LFG"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Microminiature SMT Side Actuated, 4.2 x 2.8 x 1.42mm, with pegs, with shield pin"
 			(at 71.12 237.49 0)
 			(hide yes)
 			(show_name no)
