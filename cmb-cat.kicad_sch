@@ -558,7 +558,7 @@
 				)
 				(uuid "d011b8f6-8bc5-4771-9198-fb3d5cd02378")
 			)
-			(table_cell "CMC-101"
+			(table_cell "CMC101"
 				(exclude_from_sim no)
 				(at 198.12 20.32 0)
 				(size 19.05 2.54)
@@ -1000,7 +1000,7 @@
 				)
 				(uuid "857c04bf-8835-48b2-9a24-b1342ef686f9")
 			)
-			(table_cell "0x70"
+			(table_cell "0x20"
 				(exclude_from_sim no)
 				(at 153.67 38.1 0)
 				(size 15.24 2.54)
@@ -1017,7 +1017,7 @@
 				)
 				(uuid "99da904c-cf7c-492a-be69-16901714d110")
 			)
-			(table_cell "PCA9538 I/O expander"
+			(table_cell "PCAL6416AHF I/O expander"
 				(exclude_from_sim no)
 				(at 168.91 38.1 0)
 				(size 29.21 2.54)
@@ -1051,7 +1051,7 @@
 				)
 				(uuid "bddda726-be24-41e0-ba23-6ca0accabf87")
 			)
-			(table_cell "A1=0, A0=0"
+			(table_cell "ADDR = 0"
 				(exclude_from_sim no)
 				(at 217.17 38.1 0)
 				(size 46.99 2.54)
@@ -1068,7 +1068,7 @@
 				)
 				(uuid "10debc15-0d4b-4460-92f7-ddbbe20f14bd")
 			)
-			(table_cell "0x71"
+			(table_cell "0x21"
 				(exclude_from_sim no)
 				(at 153.67 40.64 0)
 				(size 15.24 2.54)
@@ -1085,7 +1085,7 @@
 				)
 				(uuid "a88fbeab-7463-4550-ba4a-ccbcd39f64f3")
 			)
-			(table_cell "PCA9538 I/O expander"
+			(table_cell "PCAL6416AHF I/O expander"
 				(exclude_from_sim no)
 				(at 168.91 40.64 0)
 				(size 29.21 2.54)
@@ -1119,7 +1119,7 @@
 				)
 				(uuid "cc38f228-ca69-4c5f-8d33-d5f68f347158")
 			)
-			(table_cell "A1=0, A0=1"
+			(table_cell "ADDR = 1"
 				(exclude_from_sim no)
 				(at 217.17 40.64 0)
 				(size 46.99 2.54)
@@ -1206,8 +1206,8 @@
 			)
 		)
 	)
-	(label "EXT_RST_N"
-		(at 109.22 149.86 180)
+	(label "ECAT_RST"
+		(at 107.95 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1356,7 +1356,7 @@
 		)
 		(uuid "b2a7ae27-8653-4da1-aa2b-482d8d8cf855")
 	)
-	(label "EXT_RST_N"
+	(label "ECAT_RST"
 		(at 99.06 104.14 0)
 		(effects
 			(font
@@ -1424,7 +1424,7 @@
 				(justify right)
 			)
 		)
-		(pin "EXT_RST_N" output
+		(pin "ECAT_RST" output
 			(at 111.76 104.14 180)
 			(uuid "efeac2a2-7682-4dc7-83ee-f6f1b23da506")
 			(effects

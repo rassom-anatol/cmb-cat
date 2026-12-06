@@ -4639,12 +4639,6 @@
 		(uuid "be7e221b-39ef-4382-897a-2fa072198f3c")
 	)
 	(junction
-		(at 96.52 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c13e3184-1a05-4128-9e10-43ecd1885bfd")
-	)
-	(junction
 		(at 274.32 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4907,16 +4901,6 @@
 			(type solid)
 		)
 		(uuid "1044f307-147d-48f5-8abb-029cefa03cde")
-	)
-	(wire
-		(pts
-			(xy 96.52 107.95) (xy 96.52 109.22)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "10fb33f7-68b4-4dc6-8990-d0ebb76ac371")
 	)
 	(wire
 		(pts
@@ -5460,16 +5444,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 96.52) (xy 96.52 100.33)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "3e91ce21-e6e2-4936-bd2a-4efb43da7e7b")
-	)
-	(wire
-		(pts
 			(xy 265.43 120.65) (xy 266.7 120.65)
 		)
 		(stroke
@@ -5620,7 +5594,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 105.41) (xy 121.92 105.41)
+			(xy 127 105.41) (xy 113.03 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5640,7 +5614,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 100.33) (xy 127 100.33)
+			(xy 113.03 100.33) (xy 127 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6370,16 +6344,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 96.52) (xy 87.63 96.52)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "a384e6a0-0835-438d-8c96-bb214eeb6063")
-	)
-	(wire
-		(pts
 			(xy 312.42 114.3) (xy 312.42 125.73)
 		)
 		(stroke
@@ -6507,16 +6471,6 @@
 			(type default)
 		)
 		(uuid "ade981bd-c44d-4f6d-9d16-0d7db12b7045")
-	)
-	(wire
-		(pts
-			(xy 95.25 96.52) (xy 96.52 96.52)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "b0ac7a9b-0cef-4ba5-b20b-fb70e1cef956")
 	)
 	(wire
 		(pts
@@ -7930,7 +7884,7 @@
 	)
 	(hierarchical_label "LAN9252_RST_N"
 		(shape input)
-		(at 91.44 100.33 180)
+		(at 113.03 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8007,7 +7961,7 @@
 	)
 	(hierarchical_label "SPI0_MISO"
 		(shape output)
-		(at 121.92 105.41 180)
+		(at 113.03 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8790,109 +8744,6 @@
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
 					(reference "#PWR0218")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 91.44 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0d3ed79e-28c7-46a0-8810-4b95703cf289")
-		(property "Reference" "R35"
-			(at 92.456 94.488 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 88.392 95.504 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 91.44 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 91.44 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10k +/-1% 0402 thick film, AEC-Q200, 1/10W"
-			(at 91.44 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "KOA Speer"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "RK73H1ETTP1002F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a4b9b70-df11-4753-b2a4-71836db0a430")
-		)
-		(pin "2"
-			(uuid "24cf6930-9059-4696-a3f5-8ac640a91c59")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
-					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -11884,82 +11735,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 83.82 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e0273ec-e945-47fe-b1af-8ba4bef93c0e")
-		(property "Reference" "#PWR0168"
-			(at 82.65 93.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 78.232 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5eca3d0b-630a-4289-b87a-66c73c599495")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
-					(reference "#PWR0168")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Memory_EEPROM:24LC32")
 		(at 370.84 43.18 0)
 		(unit 1)
@@ -13051,82 +12826,6 @@
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
 					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "536c6bf0-eaca-425b-bf6e-04eb98814ce1")
-		(property "Reference" "#PWR0166"
-			(at 99.44 108.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9bf9a654-c203-4a07-b80b-01a6f9363013")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
-					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -14789,130 +14488,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 96.52 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "721d8a10-4e38-4d1c-bd6f-b1d2f06ffb13")
-		(property "Reference" "C83"
-			(at 99.44 102.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 99.44 105.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 96.52 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 96.52 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" "TAIYO YUDEN"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" "EMK105B7104KV-F"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" "587-1232-1-ND"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field4" "Digikey"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e9c7cd7e-6d64-4de0-bc89-436875698b35")
-		)
-		(pin "2"
-			(uuid "ba7a3306-a0ee-4f73-8483-cff5115a5a93")
-		)
-		(instances
-			(project "cmb-cat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/7677b130-9266-4081-810e-b27344814fef"
-					(reference "C83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 407.67 34.29 0)
 		(unit 1)
@@ -15293,7 +14868,7 @@
 			)
 		)
 		(property "Value" "ABM8-25.000MHZ-10-D1G-T"
-			(at 89.28 78.61 0)
+			(at 57.912 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

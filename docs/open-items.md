@@ -555,6 +555,20 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 - **U18** (24LC32, EtherCAT config EEPROM) - SOIC-8 is the obvious choice but the field is
   empty, so it will not reach layout.
 - **H3** (MountingHole_Pad on the EtherCAT chassis island) - empty.
+- **J5** (USB-C receptacle) - still no part chosen, so no footprint. Note this gates SW1's
+  usefulness: rpiboot needs USB to a host, so however J5 is made accessible through the
+  enclosure decides whether SW1 needs to be reachable too.
+
+**Why `GPIO_VREF` stays on carrier +3.3V.** CM4IO ties it to its `+3.3v`, but in CM4IO that
+net *is* `Module1.84/86` — the reference design has no carrier regulator at all, so it is not
+evidence for deriving VREF from the module. On CMB-CAT `U7`'s `EN` is tied to +5V, so the
+carrier 3.3V is up whenever +5V is, independent of the CM4. Press SW2 and the CM4 powers down
+while the LAN9252, expander and EEPROMs stay alive and can drive into CM4 GPIO pins. With
+VREF on the carrier rail those pins stay referenced and clamp normally; on `PI_3V3` the bank
+reference would be 0 V and every driven input would forward-bias its clamp diode into a dead
+rail. `PI_3V3` carries only the power LED and its buffer, and nothing else should move there:
+anything that must work while the CM4 is off (U14 driving `GLOBAL_EN` above all) has to stay
+on U7.
 
 ---
 
@@ -600,6 +614,30 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   internal pulls - *"these inputs must be connected to either VCC or VSS"* - unlike onsemi's
   CAT24C32. WP is on jumper JP1 with R16
 - J20 (30-way FFC) replaced by J21 (FH12-24S-0.5SH(55))
+- SW1 (rpiboot) specified: **Alps Alpine `SSSS811101`**, SPDT 1-pole 2-position slide, side
+  (horizontal) actuator, 1.5 mm travel, SMD right-angle, 6.7 x 2.6 x 1.4 mm, -40/+85 C,
+  22,667 in stock at $1.33. Chosen side-actuated so it reaches the board edge like the other
+  connectors, since the top surface is covered in the installed product.
+
+  Temperature did most of the filtering — the cheap, popular, small ones are all +70 C parts
+  and would each have become the board's new limiting component: Nidec `CUS-12TB` (-20/+70,
+  72,926 stock), C&K `OS102011MA1QN1` (-30/+70, 125,102), E-Switch `EG1218` (-20/+70), C&K
+  `AYZ0102AGRLC` (-10/+60). `SSSS811101` is the only side-actuated part that clears +85.
+
+  **Terminal spacing is deliberately non-uniform** — 3.0 mm then 1.5 mm, middle terminal
+  0.75 mm off centre. The SnapEDA footprint was verified dimension-by-dimension against Alps
+  SSSS8 catalogue Drawing No.3 and is correct, including the 2x o0.9 locating holes 3 mm
+  apart and the four 1.0 x 0.8 mm ground pads on an 8.3 mm outer span. Installed as
+  `cmb-cat:SW_SSSS811101` with Alps' own STEP.
+
+  **Terminal 2 is the common** ("C" in the Alps circuit diagram), and KiCad's `Switch:SW_SPDT`
+  independently puts its pole on pin 2, so the existing wiring is already right: pin 2 =
+  `nRPIBOOT`, pin 1 = GND, pin 3 = no-connect. Keep the stock symbol — SnapEDA's is three
+  unnamed passive pins with no switch graphic.
+- Power-LED buffer U5 moved off the carrier +3.3V onto `PI_3V3` (C17 moved with it, C32 added
+  to keep the carrier rail decoupled). The indicator is now wholly in the CM4 domain, which
+  removes the ~1 mA path that used to flow `PI_3V3` -> D5 -> R10 -> U5's output clamp into an
+  unpowered carrier rail. `GPIO_VREF` deliberately stays on carrier +3.3V — see below
 - EtherCAT MDI pair polarity corrected on both ports, 2026-12-05. Every pair reached the
   connector inverted: the LAN9252's positive output arrived on the pin documented as negative
   (`TXPA` -> `J18.2` = TX-, and the same for TXN/RXP/RXN on both ports). Harmless across the
