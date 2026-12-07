@@ -20,8 +20,8 @@ Addresses below are **7-bit**.
 | **0x60** | TUSB320 | CMB-CAT | ADDR pulled low (0x61 if pulled high) |
 | **0x64** | ATSHA204A | CMB-CAT | config-zone default `0xC8` |
 | **0x65** | ATSHA204A | CMC101 | **must be reprogrammed** — see below |
-| **0x6F** | MCP7940N RTC (U20) | CMB-CAT | fixed, not changeable |
-| **0x20** | PCAL6416A I/O expander (U3) | CMB-CAT | ADDR tied to GND |
+| **0x6F** | MCP7940N RTC (U301) | CMB-CAT | fixed, not changeable |
+| **0x20** | PCAL6416A I/O expander (U504) | CMB-CAT | ADDR tied to GND |
 | 0x21 | *(the only other PCAL64xx address)* | CMC301? | see the constraint below — **undecided** |
 
 ---
@@ -35,23 +35,23 @@ whole 0x50–0x57 block to the 24Cxx family.
 
 **The 24LC32 address pins have no internal pulls.** The datasheet is explicit: *"These
 inputs must be connected to either VCC or VSS."* Unlike onsemi's CAT24C32, which pulls them
-down internally, a floating pin on a 24LC32 gives an undefined address. U10's A0/A1/A2 are
-tied to GND through R67 (0R) giving 0x50; U18's are tied directly.
+down internally, a floating pin on a 24LC32 gives an undefined address. U503's A0/A1/A2 are
+tied to GND through R505 (0R) giving 0x50; U202's are tied directly.
 
 **The PCAL6416A has only ONE address pin — this is now the tightest constraint on the bus.**
 Its address is `0100 00[ADDR]`, so **0x20 or 0x21 and nothing else**. The 8-bit sibling
 PCAL6408A uses the *same* two addresses, so dropping to it saves nothing here.
 
-CMB-CAT's U3 takes 0x20. If CMC301 also fits a PCAL64xx part it must take 0x21, and the
+CMB-CAT's U504 takes 0x20. If CMC301 also fits a PCAL64xx part it must take 0x21, and the
 stack then has **no address left for a third expander, ever** — including one on CMC101,
-whose six control signals currently run through CMB-CAT's U3.
+whose six control signals currently run through CMB-CAT's U504.
 
 This is a regression against the old plan: the PCA9538 it replaced had two address pins and
 four addresses (0x70–0x73), two of them spare. Options if headroom is wanted on CMC301:
 
 | Part | I/O | Addresses | Note |
 |---|---|---|---|
-| TCA9555PWR | 16 | 0x20–0x27 | 0x22–0x27 free alongside U3; second part number |
+| TCA9555PWR | 16 | 0x20–0x27 | 0x22–0x27 free alongside U504; second part number |
 | TCA9554APWR | 8 | 0x38–0x3F | wholly separate block, 8 addresses |
 | PCAL9555APW | 16 | 0x20–0x27 | right part — same Agile I/O *and* 3 address pins — but only ~300 in stock, unusable for production |
 
@@ -97,7 +97,7 @@ in the production test: pull power, restore, confirm time was kept.
 
 ## Changed 2026-12-05
 
-CMB-CAT's expander moved **PCA9538BS @ 0x70 → PCAL6416AHF @ 0x20** (U11 → U3). Reasons:
+CMB-CAT's expander moved **PCA9538BS @ 0x70 → PCAL6416AHF @ 0x20** (U502 → U504). Reasons:
 8 I/O were full and two more signals needed homes (`CMC301_INT`, and an output to drive the
 LAN9252 reset independently of the CM4); `PCA9539BS`, the natural 16-bit sibling in the same
 HVQFN package, is **Obsolete**; and PCAL6416A adds an interrupt mask and input latch, which

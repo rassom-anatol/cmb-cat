@@ -34,7 +34,7 @@ improvise, their 5V sags, and the resulting failures look like CMB-CAT bugs.
 ### Why the inherited CM4IO regulator does not apply
 
 CM4IO uses AP64501SP-13 / AP64351, both **3.8–40 V input**. CMC's bus goes to 48V — the
-`VM_LP` annotations spell out the 24/36/48V cases and C30/C27 are 63V bulk caps. A
+`VM_LP` annotations spell out the 24/36/48V cases and C506/C511 are 63V bulk caps. A
 charged 13S pack sits near 54.6V. So those parts are a 12/24V-only solution. Harvest the
 topology and layout practice from the CM4IO `PSUs` sheet, but reselect the controller if
 an onboard converter is ever revisited.
@@ -113,7 +113,7 @@ Discrete 10/100 1CT:1CT SMD transformers, **two required**, one per EtherCAT por
 - **Halo TG110** family, e.g. `TG110-E050N5LF` — 16-pin SMD, 12.70 × 7.11 × 6.35 mm
 - Equivalents: Pulse `H1102NL`, Bel Fuse, LINK-PP `LP1102NL` / `LP1183NL`
 
-**Chosen: Pulse `HX1188NLT`** (T1, T2), after `TG110-E050N5xx` went NRND. Same SO-16
+**Chosen: Pulse `HX1188NLT`** (T202, T201), after `TG110-E050N5xx` went NRND. Same SO-16
 outline, same pin functions. It has its own symbol and land pattern in the project library —
 the stock KiCad `Transformer_Ethernet_Halo_N5_SO-16` footprint does **not** match Pulse's
 suggested pads. See `docs/open-items.md`.

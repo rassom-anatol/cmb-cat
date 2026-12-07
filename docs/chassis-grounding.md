@@ -16,10 +16,10 @@ Each island is soft-bonded to signal GND through **1 MΩ ∥ 1 nF / 2 kV**:
 
 | Island | Net | Carries | R ∥ C |
 |---|---|---|---|
-| EtherCAT | `ECAT_MH` | `J18.3`, `J19.3` drains, `H3`, plus C104/C105 from the transformer centre taps | R63 ∥ C85 |
-| Ethernet | `Net-(C108-Pad2)` | `J10.SH1/SH2` shield tabs, `H4` | R71 ∥ C108 |
-| USB | `Net-(J9-SHIELD)` | `J9.SH` shell, `H2` | R70 ∥ C106 |
-| Power | `Net-(C109-Pad1)` | `H1` only — no shield at the power entry | R66 ∥ C109 |
+| EtherCAT | `ECAT_MH` | `J202.3`, `J201.3` drains, `H201`, plus C214/C233 from the transformer centre taps | R208 ∥ C213 |
+| Ethernet | `Net-(C519-Pad2)` | `J506.SH1/SH2` shield tabs, `H501` | R522 ∥ C519 |
+| USB | `Net-(J401-SHIELD)` | `J401.SH` shell, `H401` | R406 ∥ C402 |
+| Power | `Net-(C701-Pad1)` | `H701` only — no shield at the power entry | R701 ∥ C701 |
 
 ## Why a soft bond and not just a chassis pad
 
@@ -47,10 +47,10 @@ signal GND with no defined relationship at all, which is worse for emissions, no
 the board ground becomes a floating reference relative to the enclosure.
 
 > **Caveat on mixed bonding.** The note is per-hole, so an integrator could bond the EtherCAT
-> hole (removing R63 ∥ C85) while leaving the power hole unbonded. The EtherCAT island would
+> hole (removing R208 ∥ C213) while leaving the power hole unbonded. The EtherCAT island would
 > then reach chassis, chassis would reach nothing, and the shield would float — the exact
 > failure this scheme exists to prevent. **If any mounting hole is bonded to chassis, the
-> power-entry hole (H1) must be among them.**
+> power-entry hole (H701) must be among them.**
 
 Power entry is the designated permanent bond because that is where cable-borne common-mode
 current enters and leaves. Bonding there gives it a short path out, rather than letting it
@@ -109,7 +109,7 @@ cheaper and better: 3 kV instead of 2 kV, and 2.70 mm of creepage instead of 1.8
 $4.20 a board across all seven. The cost is board area, which is the real trade on a
 65 x 57 mm outline.
 
-R63/R66/R70/R71 are 1 MΩ in **1210** for the same creepage reason, not for power.
+R208/R701/R406/R522 are 1 MΩ in **1210** for the same creepage reason, not for power.
 
 > These gaps are KiCad's IPC-derived nominal lands. If the fab's solder-mask expansion or
 > the project's clearance rules shrink them, the real creepage is whatever ends up on the
@@ -117,22 +117,22 @@ R63/R66/R70/R71 are 1 MΩ in **1210** for the same creepage reason, not for powe
 
 ## Also settled here
 
-`C107` replaced `C1` on the Ethernet jack centre taps (`J10.1/6/7/12`, all four commoned).
+`C518` replaced `C1` on the Ethernet jack centre taps (`J506.1/6/7/12`, all four commoned).
 It was **100 nF 16 V in 0402**,
 inherited from CM4IO, sitting in the Bob Smith position on the isolated side of the barrier
 with no meaningful surge withstand. Now 1 nF / 2 kV in 1206, matching the EtherCAT side.
 
 Mounting holes consolidated: H5–H8 (plain `MountingHole`, no pad) removed from the root
-sheet; H1–H4 are the four pad-type holes.
+sheet; H701–H501 are the four pad-type holes.
 
 ## Open
 
 **Classic Bob Smith uses 75 Ω from each centre tap** to the common node rather than tying
-them directly. T1 and T2 bond TX and RX centre taps straight together, which loses some
+them directly. T202 and T201 bond TX and RX centre taps straight together, which loses some
 common-mode damping. The LAN9252 EVB omits the resistors too, and for a short in-machine
 harness it is commonly skipped — recorded so it is a known trade rather than an oversight.
 
-**The EtherCAT "shield" is not a shell.** J18/J19 are JST GH — plastic body, no shield can.
+**The EtherCAT "shield" is not a shell.** J202/J201 are JST GH — plastic body, no shield can.
 Pin 3 is a drain-wire pin, so it only does anything if the harness is actually shielded
 twisted pair. With unshielded discrete wires its real job is the crosstalk guard between the
 TX and RX pairs.

@@ -41,12 +41,12 @@ Comments are kept out of the `.mmd` because the visual editor collapses a leadin
   likely source of the "didn't we pick USB3?" impression; nothing was ever wired to it.
   Note that even GCT's "24 contact" parts are *16 + 8 dummy* — USB 2.0 in a 24-position
   shell. A real USB 3.x receptacle is a different part again.
-- **Not micro-B, because VBUS is a power path.** `J9` VBUS feeds `U13.2`, the TPS2121's
-  second input, and `R24` (31.6 k) sets the mux limit at **3.5 A**. A micro-B receptacle is
+- **Not micro-B, because VBUS is a power path.** `J401` VBUS feeds `U702.2`, the TPS2121's
+  second input, and `R711` (31.6 k) sets the mux limit at **3.5 A**. A micro-B receptacle is
   rated around 1.8 A and BC1.2 charging tops out near 1.5 A — well under a loaded CM4 plus
   carrier. USB-C keeps USB a usable supply rather than a bench-only one. The board had a
   micro-B before commit `c96637a` replaced it.
-- **The cost of that choice** is the supporting cast USB-C requires: `U6` TUSB320 CC logic
-  (I2C 0x60), `R15` 900 k `VBUS_DET`, and the `PORT`/`ADDR` straps. Going back to micro-B
+- **The cost of that choice** is the supporting cast USB-C requires: `U401` TUSB320 CC logic
+  (I2C 0x60), `R404` 900 k `VBUS_DET`, and the `PORT`/`ADDR` straps. Going back to micro-B
   would delete all of those and hand back a real ID pin, but would cap USB power at roughly
   half what the mux is set for. If USB is ever redefined as bench-only, that trade reopens.

@@ -8276,7 +8276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d18172e")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0402"
 			(at 97.79 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8335,7 +8335,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0130")
+					(reference "#PWR0402")
 					(unit 1)
 				)
 			)
@@ -8352,7 +8352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d1874b1")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0401"
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8411,7 +8411,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0131")
+					(reference "#PWR0401")
 					(unit 1)
 				)
 			)
@@ -8428,7 +8428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e471fb9")
-		(property "Reference" "Module1"
+		(property "Reference" "Module401"
 			(at 64.77 26.797 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9136,7 +9136,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "Module1")
+					(reference "Module401")
 					(unit 2)
 				)
 			)
@@ -9153,7 +9153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "021cb17b-afcd-4ee0-9174-eb5992483a0e")
-		(property "Reference" "R56"
+		(property "Reference" "R401"
 			(at 119.888 43.688 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9239,7 +9239,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R56")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -9257,7 +9257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03b1d7dc-155d-4cb8-910b-0ef16e68784f")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0404"
 			(at 166.37 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9317,7 +9317,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR04")
+					(reference "#PWR0404")
 					(unit 1)
 				)
 			)
@@ -9334,7 +9334,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03f73c2e-9a1e-455e-8d63-241308e6a7bc")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0413"
 			(at 271.78 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9393,7 +9393,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR013")
+					(reference "#PWR0413")
 					(unit 1)
 				)
 			)
@@ -9410,7 +9410,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07ad1941-28f5-4a54-b084-95600d7ae7dd")
-		(property "Reference" "H2"
+		(property "Reference" "H401"
 			(at 274.32 106.934 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9471,7 +9471,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "H2")
+					(reference "H401")
 					(unit 1)
 				)
 			)
@@ -9489,7 +9489,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f90566a-ad1a-4d03-a731-247710ea3aac")
-		(property "Reference" "U4"
+		(property "Reference" "U402"
 			(at 207.01 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9622,7 +9622,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "U4")
+					(reference "U402")
 					(unit 1)
 				)
 			)
@@ -9639,7 +9639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c3ba473-a50d-4fd6-a6d3-c1b7c1c1fcdd")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0405"
 			(at 181.61 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9698,7 +9698,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0126")
+					(reference "#PWR0405")
 					(unit 1)
 				)
 			)
@@ -9715,7 +9715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28857a9e-6bb9-4c1f-9fcc-ddf8f3b07378")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR0411"
 			(at 234.95 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9774,7 +9774,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0135")
+					(reference "#PWR0411")
 					(unit 1)
 				)
 			)
@@ -9791,7 +9791,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d3be81d-b2dd-4ade-8ae6-62bc67207df0")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0409"
 			(at 207.01 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9850,7 +9850,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR014")
+					(reference "#PWR0409")
 					(unit 1)
 				)
 			)
@@ -9867,7 +9867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d885fe7-8afe-4e95-830e-398074abf80b")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0408"
 			(at 207.01 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9926,7 +9926,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0124")
+					(reference "#PWR0408")
 					(unit 1)
 				)
 			)
@@ -9943,7 +9943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5eaee052-c546-4ad0-b763-b49e83367918")
-		(property "Reference" "R13"
+		(property "Reference" "R403"
 			(at 227.33 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10072,7 +10072,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R13")
+					(reference "R403")
 					(unit 1)
 				)
 			)
@@ -10089,7 +10089,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fb3aeaa-b02f-4fb7-ac57-5d59702f98d1")
-		(property "Reference" "C48"
+		(property "Reference" "C401"
 			(at 195.834 29.718 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10218,7 +10218,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "C48")
+					(reference "C401")
 					(unit 1)
 				)
 			)
@@ -10235,7 +10235,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65330d32-f4c0-4601-ac79-9c5a83150064")
-		(property "Reference" "R14"
+		(property "Reference" "R402"
 			(at 168.91 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10343,7 +10343,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R14")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -10360,7 +10360,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b49ce86-2b14-489f-9846-3f553f3b03df")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0403"
 			(at 121.92 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10419,7 +10419,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0134")
+					(reference "#PWR0403")
 					(unit 1)
 				)
 			)
@@ -10436,7 +10436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6fc5b657-309e-4489-a021-6394a05773a9")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0406"
 			(at 190.5 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10495,7 +10495,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0127")
+					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -10512,7 +10512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7947a25c-5e52-46d3-aa93-f0393960480d")
-		(property "Reference" "R70"
+		(property "Reference" "R406"
 			(at 258.826 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10619,7 +10619,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R70")
+					(reference "R406")
 					(unit 1)
 				)
 			)
@@ -10636,7 +10636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "851aad99-c466-473b-b4da-47ed292d2c98")
-		(property "Reference" "R15"
+		(property "Reference" "R404"
 			(at 228.6 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10765,7 +10765,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R15")
+					(reference "R404")
 					(unit 1)
 				)
 			)
@@ -10783,7 +10783,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7298a84-ae7c-4d5e-834b-34794275e880")
-		(property "Reference" "U6"
+		(property "Reference" "U401"
 			(at 209.1533 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10921,7 +10921,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "U6")
+					(reference "U401")
 					(unit 1)
 				)
 			)
@@ -10940,7 +10940,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adc53496-e311-486a-b031-b44aef39d482")
-		(property "Reference" "J9"
+		(property "Reference" "J401"
 			(at 283.21 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10975,6 +10975,17 @@
 		)
 		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf"
 			(at 267.97 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 271.78 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11019,17 +11030,6 @@
 		)
 		(property "Part Description" "USB 2.0 Type-C receptacle, 16-pin, top mount horizontal, 5A, -40/+85C"
 			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 271.78 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,7 +11093,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "J9")
+					(reference "J401")
 					(unit 1)
 				)
 			)
@@ -11110,7 +11110,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af5f95a9-5b72-48d9-ae51-04512e37bd04")
-		(property "Reference" "C106"
+		(property "Reference" "C402"
 			(at 256.412 95.858 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11217,7 +11217,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "C106")
+					(reference "C402")
 					(unit 1)
 				)
 			)
@@ -11234,7 +11234,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b251bbd5-defb-4c20-beb1-c8a2d2508975")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0410"
 			(at 224.79 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11293,7 +11293,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0125")
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
@@ -11311,7 +11311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d22b9442-d361-4ade-8953-e3040d0205d9")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0407"
 			(at 207.01 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11371,7 +11371,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR01")
+					(reference "#PWR0407")
 					(unit 1)
 				)
 			)
@@ -11389,7 +11389,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d44b9fb9-ab32-4d55-afff-2acb451a579c")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR0412"
 			(at 255.65 102.97 0)
 			(hide yes)
 			(show_name no)
@@ -11448,7 +11448,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "#PWR0198")
+					(reference "#PWR0412")
 					(unit 1)
 				)
 			)
@@ -11465,7 +11465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efd8f2d1-91d0-4888-bc5f-f0f5207cdaf2")
-		(property "Reference" "R57"
+		(property "Reference" "R405"
 			(at 232.918 61.468 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11551,7 +11551,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005cff70b1"
-					(reference "R57")
+					(reference "R405")
 					(unit 1)
 				)
 			)

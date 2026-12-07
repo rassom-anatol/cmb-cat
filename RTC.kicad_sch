@@ -2259,7 +2259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d30bf83")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR0304"
 			(at 91.44 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2318,7 +2318,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR028")
+					(reference "#PWR0304")
 					(unit 1)
 				)
 			)
@@ -2335,7 +2335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d313aa3")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR0301"
 			(at 39.37 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2394,7 +2394,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR030")
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
@@ -2411,7 +2411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e366722")
-		(property "Reference" "U14"
+		(property "Reference" "U302"
 			(at 219.075 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2544,7 +2544,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "U14")
+					(reference "U302")
 					(unit 1)
 				)
 			)
@@ -2561,7 +2561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e37126a")
-		(property "Reference" "R19"
+		(property "Reference" "R301"
 			(at 187.325 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2688,7 +2688,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "R19")
+					(reference "R301")
 					(unit 1)
 				)
 			)
@@ -2705,7 +2705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e37178d")
-		(property "Reference" "R20"
+		(property "Reference" "R302"
 			(at 205.105 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2832,7 +2832,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "R20")
+					(reference "R302")
 					(unit 1)
 				)
 			)
@@ -2849,7 +2849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e37f6d4")
-		(property "Reference" "C22"
+		(property "Reference" "C304"
 			(at 161.671 48.3616 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2978,7 +2978,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "C22")
+					(reference "C304")
 					(unit 1)
 				)
 			)
@@ -2995,7 +2995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e37f943")
-		(property "Reference" "C24"
+		(property "Reference" "C305"
 			(at 194.31 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3124,7 +3124,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "C24")
+					(reference "C305")
 					(unit 1)
 				)
 			)
@@ -3141,7 +3141,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e382746")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR0308"
 			(at 215.9 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3200,7 +3200,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR034")
+					(reference "#PWR0308")
 					(unit 1)
 				)
 			)
@@ -3217,7 +3217,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e3893ce")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR0307"
 			(at 158.75 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3276,7 +3276,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR031")
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
@@ -3293,7 +3293,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e8e1392")
-		(property "Reference" "Y2"
+		(property "Reference" "Y301"
 			(at 70.0532 54.229 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3400,7 +3400,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "Y2")
+					(reference "Y301")
 					(unit 1)
 				)
 			)
@@ -3417,7 +3417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0524ef65-3681-45c6-96db-20ca94aed0c7")
-		(property "Reference" "#FLG010"
+		(property "Reference" "#FLG0301"
 			(at 36.83 37.72 0)
 			(hide yes)
 			(show_name no)
@@ -3478,7 +3478,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#FLG010")
+					(reference "#FLG0301")
 					(unit 1)
 				)
 			)
@@ -3495,7 +3495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24e3496b-0aae-431b-ab6b-f5af95b7c97d")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0303"
 			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3556,7 +3556,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR09")
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -3573,7 +3573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29a69339-96d9-4fbc-92ab-2629c4b4a52d")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR0302"
 			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3632,7 +3632,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR038")
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -3649,7 +3649,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45d1f1fe-5ec5-4abb-8bbc-1df58941fcd4")
-		(property "Reference" "C61"
+		(property "Reference" "C302"
 			(at 59.182 59.436 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3778,7 +3778,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "C61")
+					(reference "C302")
 					(unit 1)
 				)
 			)
@@ -3795,7 +3795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "467667a4-44e3-48f1-92d8-517dc662063e")
-		(property "Reference" "C46"
+		(property "Reference" "C303"
 			(at 101.092 40.386 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3924,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "C46")
+					(reference "C303")
 					(unit 1)
 				)
 			)
@@ -3942,7 +3942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "648df920-6469-4389-88a1-edff472d14a7")
-		(property "Reference" "J6"
+		(property "Reference" "J301"
 			(at 26.67 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +4050,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "J6")
+					(reference "J301")
 					(unit 1)
 				)
 			)
@@ -4068,7 +4068,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6eeb6b22-aebc-44a0-89c9-fd2002b14610")
-		(property "Reference" "U20"
+		(property "Reference" "U301"
 			(at 97.536 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,7 +4195,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "U20")
+					(reference "U301")
 					(unit 1)
 				)
 			)
@@ -4212,7 +4212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca202106-8946-456c-90aa-23da15e6bd7f")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0305"
 			(at 113.03 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4271,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR03")
+					(reference "#PWR0305")
 					(unit 1)
 				)
 			)
@@ -4288,7 +4288,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dddeaa58-d2ba-4091-8249-10bfe087cba3")
-		(property "Reference" "C50"
+		(property "Reference" "C301"
 			(at 59.182 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4417,7 +4417,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "C50")
+					(reference "C301")
 					(unit 1)
 				)
 			)
@@ -4434,7 +4434,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa3375c2-44b1-44f9-a33f-4cd36bcc8c8e")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR0306"
 			(at 158.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4495,7 +4495,7 @@
 		(instances
 			(project "cmb-cat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/00000000-0000-0000-0000-00005e328d89"
-					(reference "#PWR022")
+					(reference "#PWR0306")
 					(unit 1)
 				)
 			)

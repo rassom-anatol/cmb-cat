@@ -12,8 +12,8 @@ items already done are listed at the bottom so they aren't re-raised.
 `"([^"]*)"`, which stops at the `\"` inside a value like `3pin 0.1\" connector`, so the
 replacement orphaned ` connector"` into the file. **Parens still balanced**, so the usual
 structural check passed; only ERC caught it, jumping 5 -> 128 violations with dangling wires
-on sheets that had not been touched. J1 and J3 carried that value; J2 and J7 did not, and
-only J1/J3 broke.
+on sheets that had not been touched. J504 and J503 carried that value; J502 and J501 did not, and
+only J504/J503 broke.
 
 46 fields in this project contain escaped quotes, including the stock `Description` on
 **every power symbol** (`Power symbol creates a global label with name \"GND\"`), so this
@@ -85,9 +85,9 @@ distributed-clock events in PTP time — a way to correlate the motion and coord
 domains. If `SYNC_OUT` goes to a connector it needs GND adjacent on both sides and series
 termination at the source. `SYNC_IN` is pin 16, which becomes `Fan_tacho` on CM5.
 
-**RTC backup — settled.** The RTC is now an **MCP7940N (U20)** at 0x6F in TDFN-8 3x2mm.
-It has automatic battery switch-over at VTRIP 1.3-1.7 V, so the BAT54C diode-OR (D3) is gone
-and the cell connects straight to VBAT (pin 3) from J6. It has **no trickle charger anywhere
+**RTC backup — settled.** The RTC is now an **MCP7940N (U301)** at 0x6F in TDFN-8 3x2mm.
+It has automatic battery switch-over at VTRIP 1.3-1.7 V, so the BAT54C diode-OR (D503) is gone
+and the cell connects straight to VBAT (pin 3) from J301. It has **no trickle charger anywhere
 in the datasheet**, so the "ship without a cell, the user fits a primary CR1220" requirement
 is now enforced by the silicon rather than by a diode arrangement.
 
@@ -95,7 +95,7 @@ Still to do on it:
 - **`VBATEN` (RTCWKDAY 03h bit 3) must be set in firmware** or backup never engages. The
   switchover is automatic but the VBAT input is disabled by default. Production test: pull
   power, restore, confirm the time was kept.
-- **J6 needs a polarised, keyed housing.** It is a generic `Conn_01x02` and the end user
+- **J301 needs a polarised, keyed housing.** It is a generic `Conn_01x02` and the end user
   fits their own cell, so a reversed insertion puts -3 V on VBAT against a -0.6 V absolute
   maximum. Fix it mechanically; a series diode or clamp is worse.
 - **Add 100 nF on VBAT at pin 3.** The cell sits at the end of a connector and flying leads,
@@ -127,12 +127,12 @@ end-to-end, confirmed against the exported netlist:
 
 | Net | Members |
 |---|---|
-| `SPI0_CE0_N` | `J8.24` `Module1.39` `U16.50` |
-| `SPI0_SCLK` | `J8.23` `Module1.38` `U16.19` |
-| `SPI0_MOSI` | `J8.19` `Module1.44` `U16.17` |
-| `SPI0_MISO` | `J8.21` `Module1.40` `U16.13` |
-| `LAN9252_IRQ` | `J8.36` `Module1.29` `U16.44` |
-| `LAN9252_SYNC0` | `J8.11` `Module1.50` `U16.34` |
+| `SPI0_CE0_N` | `J505.24` `Module401.39` `U201.50` |
+| `SPI0_SCLK` | `J505.23` `Module401.38` `U201.19` |
+| `SPI0_MOSI` | `J505.19` `Module401.44` `U201.17` |
+| `SPI0_MISO` | `J505.21` `Module401.40` `U201.13` |
+| `LAN9252_IRQ` | `J505.36` `Module401.29` `U201.44` |
+| `LAN9252_SYNC0` | `J505.11` `Module401.50` `U201.34` |
 
 `CM4_GPIO.kicad_sch` already had stub wires drawn to its hierarchical-label columns
 (x=31.75 and x=120.65) with free dangling ends, clearly left for this purpose; six
@@ -145,9 +145,10 @@ sheet pins' wires, which is legal and avoids touching 132 labels on that sheet. 
 rather the CM4_GPIO nets carry the descriptive names, rename them in the GUI and rename the
 root local labels to match — but it changes nothing electrically.
 
-**Done and verified end-to-end:** `nEXTRST` now drives the LAN9252 reset (the net carries
-`Module1.100`, `U15.2`, `U16.11`, `R35.2`, `C83.1`), and SYNC1 reaches the CM4 through `R55`
-(0R) — `/SYNC_IN` is `Module1.16` + `R55.2`. The `SYNC_IN` sheet pin was the only thing
+**Superseded 2026-12-07.** `nEXTRST` no longer drives the LAN9252 reset directly — it is one
+input of the AND gate that resets the GPIO expander (`GPIO_RST_N`), and the LAN9252 now has its
+own path via `ECAT_RESET`. See the expander section. SYNC1 reaches the CM4 through `R206`
+(0R) — `/SYNC_IN` is `Module401.16` + `R206.2`. The `SYNC_IN` sheet pin was the only thing
 missing on the root CM4_GPIO box; its hierarchical label already existed inside the sheet.
 
 **Strap values, from the EVB:** `CHIP_MODE0` (48) and `CHIP_MODE1` (46) each 10k to GND = 00,
@@ -156,14 +157,14 @@ CHIP_MODE selects *port topology*, not the host interface — the PDI comes from
 `0x0140`, loaded from the EEPROM, which is why the EEPROM is mandatory.
 
 **LEDs share the strap pins.** Anode to 3V3, cathode through a resistor to the pin, so they
-are active-low: `D8`/`R52` 1k on LINKACTLED0, `D9`/`R53` 1k on LINKACTLED1, `D10`/`R54` 270R
+are active-low: `D203`/`R220` 1k on LINKACTLED0, `D202`/`R218` 1k on LINKACTLED1, `D201`/`R216` 270R
 on RUNLED. On the two link LEDs the 10k pull-down sits in series with the LED when the pin is
 high-Z, giving about 130 uA of leakage — a possible faint glow. The EVB accepts this; raise
 the pull-down or drop the LED if it is visible.
 
-**Crystal and load caps — settled 2026-11-29, one caveat left.** `Y3` is
-`ABM8-25.000MHZ-10-D1G-T` (Abracon, CL 10 pF, C0 3.0 pF max, R1 50 ohm, 3.2x2.5 mm,
-Digikey 535-13468-1-ND). `C81`/`C82` are 15 pF C0G 50V 0402, Murata
+**Crystal and load caps — settled 2026-11-29, one caveat left.** `Y201` is
+`ABM8-25.000MHZ-10-D1G-T` (Abracon, CL 10 pF, C0 3.0 pF max, R504 50 ohm, 3.2x2.5 mm,
+Digikey 535-13468-1-ND). `C207`/`C210` are 15 pF C0G 50V 0402, Murata
 `GRM1555C1H150JA01D`, Digikey 490-5888-1-ND.
 
 Sizing per Table 18-12 Note 35, which requires pin *and* PCB capacitance to be counted:
@@ -173,7 +174,7 @@ sees ~9.75 pF, about -4 ppm. The previous 18 pF caps made it see ~11.25 pF, roug
 +17 ppm — two thirds of the +/-25 ppm EtherCAT budget spent on a wrong capacitor.
 
 Note 32's drive-reduction conditions are now all **confirmed against datasheets**, not
-assumed: C0 3.0 pF <= 5 pF, CL 10 pF <= 12 pF, R1 50 ohm <= 80 ohm. `R36` = 499R is valid.
+assumed: C0 3.0 pF <= 5 pF, CL 10 pF <= 12 pF, R504 50 ohm <= 80 ohm. `R207` = 499R is valid.
 
 **Still open — two margin problems, neither fixed by the above.**
 
@@ -207,7 +208,7 @@ on all 65 pins.
 49). They are the parallel/DIGIO/MII alternatives, unused in SPI PDI mode.
 
 **VDDIO decoupling deviates from the EVB on purpose:** five 0.1 uF (one per VDDIO pin) plus
-`C76`, a 10 uF bulk, where the EVB fits six 0.1 uF.
+`C231`, a 10 uF bulk, where the EVB fits six 0.1 uF.
 
 ---
 
@@ -218,8 +219,8 @@ x=282 on a 431.8 mm page). Putting it there means no cross-sheet plumbing at all
 signal is already a local label on that sheet. Move it to its own sheet later if you prefer;
 it is a drag in the GUI.
 
-**Connector: Hirose `FH12-24S-0.5SH(55)`** (J21), 24-way, 0.5 mm, right-angle ZIF,
-bottom contact. The 30-way J20 was removed. KiCad ships no FH12A (top-contact) land pattern,
+**Connector: Hirose `FH12-26S-0.5SH(55)`** (`J507`), 26-way, 0.5 mm, right-angle ZIF,
+bottom contact. The 30-way original was removed, then 24-way was superseded by 26-way. KiCad ships no FH12A (top-contact) land pattern,
 and the `(55)` suffix is the active part - the bare `FH12-24S-0.5SH` is obsolete. 14,358 in
 stock at the time of selection.
 
@@ -231,7 +232,7 @@ stock at the time of selection.
 Only these cannot go through it: SPI4 SCLK/MOSI/MISO/CE0_N, SPI6 SCLK/MOSI/MISO/CE0_N/CE1_N
 (MHz rate, and CE must toggle per frame), and SDA0/SCL0 (the bus that reaches the expander
 cannot bootstrap itself). `CTRL_ENABLE` and `CMC301_SLEEP_N` moved to the CMC301 expander,
-mirroring what U3 does for CMC101. `SPI4_CE1_N` is not needed on the FFC at all - it goes
+mirroring what U504 does for CMC101. `SPI4_CE1_N` is not needed on the FFC at all - it goes
 to GPIO25, allocated to the TMC8100, which lives on CMB-CAT.
 
 `CTRL_STATUS` was kept as a dedicated conductor: per the TMC6460 errata the part clears
@@ -284,12 +285,12 @@ be actively driven to run:
   When the CM4 resets its GPIOs go high-Z and the pull-down disables the power stage, which
   is the behaviour you want.
 - **`SLEEPN` (2), active low, internal pull-down.** Register contents are lost in sleep, so
-  this is also the reset. Driven from expander pin IO0 with `R57` (10k) pulling it up on
+  this is also the reset. Driven from expander pin IO0 with `R405` (10k) pulling it up on
   CMB-CAT, so the default is awake and software has to deliberately assert it. That avoids
   driving it from `nEXTRST`, because the datasheet warns "do not assert this pin while the
   motor is moving" and `nEXTRST` falls on any CPU reset.
 - **`FAULTN` (35)** is open-drain with an internal pull-up, so the three devices wire-OR onto
-  `CTRL_STATUS` (GPIO26); `R56` (10k) is the external pull-up on this side.
+  `CTRL_STATUS` (GPIO26); `R401` (10k) is the external pull-up on this side.
 - **`CLK` (7)** is left to CMC301. The internal oscillator is 15 MHz +/-5%, and per the errata
   the 599 Hz electrical output-frequency limit is derived from it, so it can trip at roughly
   542 to 570 Hz. Feed an external clock there if that matters.
@@ -301,7 +302,7 @@ the old `GPIO22` / `GPIO26` labels in the GUI if you want the warnings gone.
 
 ---
 
-## I2C GPIO expander (U3, PCAL6416AHF) — replaced U11/PCA9538BS on 2026-12-05
+## I2C GPIO expander (U504, PCAL6416AHF) — replaced U502/PCA9538BS on 2026-12-05
 
 16-bit, HWQFN24, 0x20. Swapped because the PCA9538's 8 I/O were full and two more signals
 needed homes: `CMC301_INT`, and an output to reset the LAN9252 independently of the CM4.
@@ -317,15 +318,16 @@ As wired and verified against the netlist:
 | P0_3 (4) | `CMC101_FAN` | | P1_3–P1_7 | spare |
 | P0_4 (5) | `CMC101_RST_N` | | ADDR (18) | GND → 0x20 |
 | P0_5 (6) | `CMC101_STO_WDO_N` | | RESET (24) | `EXT_RST_N` |
-| P0_6 (7) | no-connect | | INT (22) | `GPIO22`, R58 10k pull-up |
-| P0_7 (8) | `ECAT_RESET` | | VDD(P) 21 / VDD(I2C) 23 | +3.3V, C18 + C30 |
+| P0_6 (7) | no-connect | | INT (22) | `GPIO22`, R506 10k pull-up |
+| P0_7 (8) | `ECAT_RESET` | | VDD(P) 21 / VDD(I2C) 23 | +3.3V, C505 + C506 |
 
-**`R21`/`R23` (10k) pull `CMC101_RST_N` and `CMC301_RST_N` down.** At POR the expander pins
+**`R513`/`R515` (10k) pull `CMC101_RST_N` and `CMC301_RST_N` down.** At POR the expander pins
 are high-Z inputs, so both daughterboards are held in reset until firmware releases them —
 the right default for boards that drive motors.
 
-**The LAN9252 reset path.** `P0_7` → `ECAT_RESET` → `R74` 10k pull-up → `U17` (SN74LVC1G07,
-open-drain) → `ECAT_RST` → `R73` 10k pull-up → `U16.11`. The buffer is not optional: LAN9252
+**The LAN9252 reset path.** `P0_7` → `ECAT_RESET` → `R517` 10k pull-up (with `R518`, a DNP
+pull-down, as the opposite option) → `U506` (SN74LVC1G07, open-drain) → `ECAT_RST_N` → `R521`
+10k pull-up → `U201.11`. The buffer is not optional: LAN9252
 `RST#` is open-drain **bidirectional** (it is driven low by the chip's own POR *and* by an
 EtherCAT master reset command), so a push-pull expander output on that node would contend.
 The pull-up on `ECAT_RESET` is also not optional — PCAL6416A powers up with the configuration
@@ -344,13 +346,13 @@ outputs driven low during init, and add no-connect flags in the schematic.
 **Do not route `PGOOD_3V3` here.** The expander is powered from the rail PGOOD monitors, so
 the one failure it exists to report also kills the reporter — and the host already learns the
 same thing from every carrier I2C device going NAK. `PGOOD` is correctly used already: it
-sinks `D1` (red) through `R12` (1k) from **+5V**, a domain that survives the failure. The two
+sinks `D703` (red) through `R709` (1k) from **+5V**, a domain that survives the failure. The two
 orphaned `PGOOD_3V3` sheet pins should simply be deleted.
 
-> **`nRTC_INT` is pulled up to +5 V, not 3.3 V.** `R19` (510k) on `RTC.kicad_sch` references
+> **`nRTC_INT` is pulled up to +5 V, not 3.3 V.** `R301` (510k) on `RTC.kicad_sch` references
 > `+5V`, so that net idles at 5 V. Feeding it to any 3.3 V input — the expander included —
 > forward-biases the input protection diode. The current is only a few microamps through
-> 510k so nothing is damaged, but it is wrong. Re-reference `R19` to `+3.3V` before using
+> 510k so nothing is damaged, but it is wrong. Re-reference `R301` to `+3.3V` before using
 > this signal.
 
 See `docs/i2c-address-map.md` for the address constraint the swap introduced: PCAL64xx parts
@@ -384,20 +386,20 @@ sometimes tighter than the generic electrolytic pattern.
 **Target operating range is -20 C to +85 C** (decided 2026-12-05). Standard CM4 and JST GH
 connectors both clear it, so no part change is needed for temperature. Full industrial
 -40 C would have required a CM4 `ET` variant (-40/+85, +$15-20) and a different connector
-family for J6/J18/J19 -- GH is -25 C across the whole series.
+family for J301/J202/J201 -- GH is -25 C across the whole series.
 
 **Is +85 C the ambient or the component ceiling?** This is the open half of the decision.
 About 30 parts are rated to exactly +85 C and nothing on the board goes higher: CM4,
 LAN9252, HX1188NLT, both 24LC32s, both crystals, MCP7940N, PCAL6416AHF, MUN12AD01-SH,
-TPD4EUSB30, J10, J22, all 7 LEDs, TUSB320, and 14 of the ceramics. If +85 is the *ambient*
+TPD4EUSB30, J506, J507, all 7 LEDs, TUSB320, and 14 of the ceramics. If +85 is the *ambient*
 spec then every one of them is over its rating once self-heating is counted, and the CM4
 throttles at 80 C junction well before that. If it is the component ceiling, the usable
 ambient is more like +60 to +70 C. Settle this before the fan/fanless call below -- the two
 questions are the same question.
 
 **The 14x `GRM21BR61E106KA73L` (10 uF 25 V) are X5R, -55/+85** -- the only ceramics on the
-board that do not reach +125 C. Bulk decoupling on +3.3 V and +5 V: C36, C40, C47, C49, C51,
-C52, C57-C60, C76, C87, C102, C103. X7R parts exist in the same 0805/10 uF/25 V slot and
+board that do not reach +125 C. Bulk decoupling on +3.3 V and +5 V: C704, C705, C715, C716, C717,
+C718, C708-C711, C231, C515, C507, C508. X7R parts exist in the same 0805/10 uF/25 V slot and
 would give the hot end some margin. Everything else (resistors -55/+155, X7R/C0G ceramics,
 TVS, Schottky) is comfortable.
 
@@ -446,11 +448,11 @@ old rail. Eight such symbols have been found on this project in two batches (202
 
 | sheet | ref | lib_id said | Value says | actually feeds |
 |---|---|---|---|---|
-| CM4_GPIO | `#PWR021` | +3.3V | +5V | J8 5V decoupling |
-| PSUs | `#PWR07` | +5V | +3.3V | R18 pull-up, U7 PGOOD |
-| PSUs | `#PWR08` | +5V | +3.3V | R17 pull-up, U13 ST |
-| RTC | `#PWR09` | +5V | +3.3V | U20 MCP7940N VCC |
-| RTC | `#PWR022` | +5V | +3.3V | U14 VCC / C22 |
+| CM4_GPIO | `#PWR021` | +3.3V | +5V | J505 5V decoupling |
+| PSUs | `#PWR07` | +5V | +3.3V | `R709` pull-up, `U701` PGOOD |
+| PSUs | `#PWR08` | +5V | +3.3V | R712 pull-up, U702 ST |
+| RTC | `#PWR09` | +5V | +3.3V | U301 MCP7940N VCC |
+| RTC | `#PWR022` | +5V | +3.3V | U302 VCC / C304 |
 | CM4_GPIO | `#PWR0333` | +3.3V | +5V | was also unannotated (`#PWR`) |
 | PSUs | `#PWR065` | +3.3V | +5V | **the +5V rail itself** |
 | PSUs | `#PWR066` | +3.3V | +5V | |
@@ -493,18 +495,18 @@ sheet that has it before changing a `lib_id` or placing a new power symbol type.
 ## BOM completion — paused 2026-11-29, needs a distributor API key
 
 **State (2026-12-07).** 203 components. **Every component now has a footprint** — the
-last two, `SW1` and the USB-C receptacle, were resolved on 2026-12-05/07. Only `H1`-`H4`
-and `JP1` lack MPNs, all deliberately excluded from the BOM.
+last two, `SW502` and the USB-C receptacle, were resolved on 2026-12-05/07. Only `H701`-`H501`
+and `JP501` lack MPNs, all deliberately excluded from the BOM.
 
 **Resistors are standardised on KOA** (one manufacturer, as requested), extending the
-RK73H1E series already used for R52/R53. Scheme verified before use:
+RK73H1E series already used for R220/R218. Scheme verified before use:
 `RK73H1ETTP<EIA 4-digit>F`, AEC-Q200 thick film 1% 1/10W; 0 ohm is a different series,
 `RK73Z1ETTP`.
 
 **The open risk: availability is almost entirely unverified.** Of the 14 KOA values
 assigned, exactly one is confirmed in stock (`RK73H1ETTP1212F`, 12k1, 84.5k at Digikey)
 and one is confirmed **absent** (`RK73H1ETTP2982F`, 29.8k — correct code, not carried).
-R24's MPN was cleared and flagged rather than left as a plausible but unstockable number.
+R711's MPN was cleared and flagged rather than left as a plausible but unstockable number.
 The other twelve are scheme-derived only. A 1-in-2 failure rate in the sample means the
 rest cannot be assumed.
 
@@ -524,12 +526,12 @@ schematic; then work the remaining 69 parts, Digikey first and Mouser for anythi
 does not carry. Record MPN and manufacturer only — the user does not want distributor
 order numbers.
 
-**Decisions already made** (do not re-ask): bulk caps C19/C20/C21 are polymer aluminium
-16 V; LEDs D8 green, D9 yellow, D10 green, D3 blue; H1-H4 and JP1 are board features and
+**Decisions already made** (do not re-ask): bulk caps C713/C702/C719 are polymer aluminium
+16 V; LEDs D203 green, D202 yellow, D201 green, D503 blue; H701-H501 and JP501 are board features and
 are excluded from the BOM with no part number.
 
-**Still needing a decision:** ferrite bead current rating (FB1/FB3/FB4/FB5, 220R@100M);
-dielectric and voltage for the 10p, 22n, 1u, 100p, 470p and 6.8pF capacitors. The `J5`/`SW1`
+**Still needing a decision:** ferrite bead current rating (FB202/FB201/FB204/FB203, 220R@100M);
+dielectric and voltage for the 10p, 22n, 1u, 100p, 470p and 6.8pF capacitors. The `J401`/`SW502`
 part numbers that used to gate footprints are now resolved.
 
 
@@ -572,10 +574,10 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 
 ## Footprints still unassigned
 
-- **U18** (24LC32, EtherCAT config EEPROM) - SOIC-8 is the obvious choice but the field is
+- **U202** (24LC32, EtherCAT config EEPROM) - SOIC-8 is the obvious choice but the field is
   empty, so it will not reach layout.
-- **H3** (MountingHole_Pad on the EtherCAT chassis island) - empty.
-- **J9** (USB-C receptacle, was J5) - part chosen 2026-12-05: **GCT `USB4105-GF-A`**, USB 2.0 16-pin,
+- **H201** (MountingHole_Pad on the EtherCAT chassis island) - empty.
+- **J401** (USB-C receptacle, was J5) - part chosen 2026-12-05: **GCT `USB4105-GF-A`**, USB 2.0 16-pin,
   horizontal top-mount, 5 A, -40/+85 C, 296,283 in stock at $0.80. The design only uses
   VBUS / CC1 / CC2 / D+- / GND / shield - all four SuperSpeed pairs and both SBU pins are
   unconnected - so a 16-pin USB 2.0 part is right and the 24-pin receptacle was over-spec.
@@ -584,10 +586,10 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   and SMD-only USB-C receptacles tear their pads off. Switch to the USB4110 only if height
   above the board turns out as tight as it did for the RJ45 - it needs a PCB cutout.
 
-  **Done 2026-12-07. The reference is now `J9`, not `J5`** — the 24-pin symbol was deleted
+  **Done 2026-12-07. The reference is now `J401`, not `J5`** — the 24-pin symbol was deleted
   and the replacement auto-annotated to the next free designator. All 17 pins re-wired and
   verified: A1/A12/B1/B12 GND, A4/A9/B4/B9 VBUS, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, SH to
-  `Net-(J9-SHIELD)` with `R70`/`C106`/`H2` intact. Only the unconnected SuperSpeed and SBU
+  `Net-(J401-SHIELD)` with `R406`/`C402`/`H401` intact. Only the unconnected SuperSpeed and SBU
   pins disappeared.
 
   **Use KiCad's stock footprint and 3D model, not a SnapEDA download.** KiCad ships
@@ -600,24 +602,24 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   pads carry F.Mask properly — SnapEDA omits F.Mask and substitutes 12 hand-drawn polys,
   hard-coding mask expansion instead of following board rules.
 
-  This still gates nothing about SW1 except access: rpiboot needs USB to a host, so however
-  J9 is made reachable through the enclosure decides whether SW1 must be reachable too.
-- **J1, J2, J3, J7** are **footprint patterns only, no orderable part** (decided
+  This still gates nothing about SW502 except access: rpiboot needs USB to a host, so however
+  J401 is made reachable through the enclosure decides whether SW502 must be reachable too.
+- **J504, J502, J503, J501** are **footprint patterns only, no orderable part** (decided
   2026-12-05). `in_bom` is set to `no` on all four and their part fields are cleared, so
-  they drop out of a BOM export the way H1-H4, JP1 and TP3/4/6 already do. The footprints
-  stay (1.27 mm SMD headers). J1 and J3 had a stale `Part Description` of `3pin 0.1"
+  they drop out of a BOM export the way H701-H501, JP501 and TP502/4/6 already do. The footprints
+  stay (1.27 mm SMD headers). J504 and J503 had a stale `Part Description` of `3pin 0.1"
   connector` from when they were 2.54 mm parts; that is gone.
 
 **Why `GPIO_VREF` stays on carrier +3.3V.** CM4IO ties it to its `+3.3v`, but in CM4IO that
-net *is* `Module1.84/86` — the reference design has no carrier regulator at all, so it is not
-evidence for deriving VREF from the module. On CMB-CAT `U7`'s `EN` is tied to +5V, so the
-carrier 3.3V is up whenever +5V is, independent of the CM4. Press SW2 and the CM4 powers down
+net *is* `Module401.84/86` — the reference design has no carrier regulator at all, so it is not
+evidence for deriving VREF from the module. On CMB-CAT `U701`'s `EN` is tied to +5V, so the
+carrier 3.3V is up whenever +5V is, independent of the CM4. Press SW501 and the CM4 powers down
 while the LAN9252, expander and EEPROMs stay alive and can drive into CM4 GPIO pins. With
 VREF on the carrier rail those pins stay referenced and clamp normally; on `PI_3V3` the bank
 reference would be 0 V and every driven input would forward-bias its clamp diode into a dead
 rail. `PI_3V3` carries only the power LED and its buffer, and nothing else should move there:
-anything that must work while the CM4 is off (U14 driving `GLOBAL_EN` above all) has to stay
-on U7.
+anything that must work while the CM4 is off (U302 driving `GLOBAL_EN` above all) has to stay
+on U701.
 
 ---
 
@@ -629,6 +631,11 @@ on U7.
   ship at 0x64 and the address is permanent once locked. This belongs in the production test plan.
 
 ---
+
+> **Designators below are pre-2026-12-07 numbering.** The whole schematic was
+> re-annotated on that date (sheet-number x 100 blocks). These historical entries
+> are left as written; cross-reference `docs/annotation-map-2026-12-07.md` if you
+> need to find a part named here in the current schematic.
 
 ## Closed since raised
 
