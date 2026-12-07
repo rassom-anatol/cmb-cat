@@ -27202,7 +27202,7 @@
 				)
 			)
 		)
-		(property "Value" "THD-20-R"
+		(property "Value" "NPTC202KFMS-RC"
 			(at 246.38 205.0796 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27212,7 +27212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical"
+		(property "Footprint" "cmb-cat:Conn_02x20_Sullins_NPTC202KFMS-RC_SMD"
 			(at 245.11 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -27223,7 +27223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.toby.co.uk/uploads/publications/1673.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
 			(at 245.11 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -27244,7 +27244,7 @@
 				)
 			)
 		)
-		(property "Price" "$1.91 @ qty 1 (Digikey, Dec 2026)"
+		(property "Price" "$3.41 @ qty 1 (Digikey, Dec 2026)"
 			(at -3.81 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -27277,7 +27277,7 @@
 				)
 			)
 		)
-		(property "Field6" "61304021121"
+		(property "Field6" "NPTC202KFMS-RC"
 			(at 245.11 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -27288,7 +27288,7 @@
 				)
 			)
 		)
-		(property "Field7" "Wurth Elektronik"
+		(property "Field7" "Sullins Connector Solutions"
 			(at 245.11 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -27310,7 +27310,7 @@
 				)
 			)
 		)
-		(property "Part Description" "Header 2x20 2.54mm male THT"
+		(property "Part Description" "2x20 0.1in female header, SMT dual row without guide posts, 7.6mm insulator, -40/+125C"
 			(at 245.11 231.14 0)
 			(hide yes)
 			(show_name no)
