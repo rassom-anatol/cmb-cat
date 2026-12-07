@@ -25,6 +25,39 @@ edit. A paren-balance check is not sufficient - this corruption balanced perfect
 
 ---
 
+## PCB layout — reset to empty 2026-12-07
+
+`cmb-cat.kicad_pcb` had been carrying the **CM4IO reference board** ever since commit
+`71b36c9` renamed the project: 151 footprints, 5,655 track segments, 781 vias, 27 zones and
+a 160 x 90 mm outline, none of it CMB-CAT's. Zero of those 151 footprints linked to a current
+schematic symbol — their UUID paths are CM4IO legacy — so "Update PCB from Schematic" would
+have added all 203 components as new and orphaned all 151 existing ones. Starting from empty
+was strictly cheaper than reconciling it.
+
+Stripped to an empty board, keeping only `version`/`generator`/`general`/`paper`/`layers`/
+`setup`. The **4-layer 1.6 mm stackup is preserved** (F.Cu / In1.Cu / In2.Cu / B.Cu, 35 um
+copper, core-prepreg-core) along with the plot parameters and grid origin. DRC reports one
+violation — `invalid_outline`, no Edge.Cuts — which is expected and intentional: **no outline
+is drawn yet because the board size is still open** (see below).
+
+### Before placement starts
+
+- **Board size is undecided.** The RJ45 is 11.35 mm tall and a standard mated 40-pin pair
+  gives exactly 11.35 mm, so the jack and a HAT-sized CMC101 collide with zero clearance.
+  Either go to ~85 x 56 mm so the jack sits outside CMC101's footprint (how Raspberry Pi
+  solves it — the Pi is 85 x 56, a HAT is 65 x 56.5, and the tall connectors live in the
+  strip the HAT does not cover), or fit a taller header and keep 65 x 57. Everything else on
+  the board is <= 5.97 mm, so this is a one-component problem.
+- **LAN9252 exposed pad has no thermal vias.** 6.096 x 6.096 mm, ~640 mW, and the datasheet
+  twice calls for a via field. Fix in the footprint before placement, not in the layout after.
+  (Paste *is* already subdivided — 81 apertures for 65 pads — so that part is closed.)
+- **LAN9252 land pattern still unverified** against section 19 of `00001909A.pdf`.
+- **Stackup decision.** Start 4-layer with a hard rule that all 9 differential pairs route on
+  F.Cu over the solid In1 ground plane. If placement shows that is impossible, escalate to 6
+  before routing, not after.
+
+---
+
 ## Footprints and libraries
 
 **LAN9252 QFN-64 — check the exposed-pad paste subdivision.**
