@@ -492,9 +492,9 @@ sheet that has it before changing a `lib_id` or placing a new power symbol type.
 
 ## BOM completion — paused 2026-11-29, needs a distributor API key
 
-**State.** 194 components. All but two have a footprint (`J5` USB-C and `SW1` SPDT are
-waiting on part numbers). 63 parts have MPNs from this session; **69 parts / 36 groups
-still have none.**
+**State (2026-12-07).** 203 components. **Every component now has a footprint** — the
+last two, `SW1` and the USB-C receptacle, were resolved on 2026-12-05/07. Only `H1`-`H4`
+and `JP1` lack MPNs, all deliberately excluded from the BOM.
 
 **Resistors are standardised on KOA** (one manufacturer, as requested), extending the
 RK73H1E series already used for R52/R53. Scheme verified before use:
@@ -529,8 +529,8 @@ order numbers.
 are excluded from the BOM with no part number.
 
 **Still needing a decision:** ferrite bead current rating (FB1/FB3/FB4/FB5, 220R@100M);
-dielectric and voltage for the 10p, 22n, 1u, 100p, 470p and 6.8pF capacitors; and part
-numbers for `J5` and `SW1`, which gate their footprints.
+dielectric and voltage for the 10p, 22n, 1u, 100p, 470p and 6.8pF capacitors. The `J5`/`SW1`
+part numbers that used to gate footprints are now resolved.
 
 
 ## Open decisions
@@ -575,7 +575,7 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
 - **U18** (24LC32, EtherCAT config EEPROM) - SOIC-8 is the obvious choice but the field is
   empty, so it will not reach layout.
 - **H3** (MountingHole_Pad on the EtherCAT chassis island) - empty.
-- **J5** (USB-C receptacle) - part chosen 2026-12-05: **GCT `USB4105-GF-A`**, USB 2.0 16-pin,
+- **J9** (USB-C receptacle, was J5) - part chosen 2026-12-05: **GCT `USB4105-GF-A`**, USB 2.0 16-pin,
   horizontal top-mount, 5 A, -40/+85 C, 296,283 in stock at $0.80. The design only uses
   VBUS / CC1 / CC2 / D+- / GND / shield - all four SuperSpeed pairs and both SBU pins are
   unconnected - so a 16-pin USB 2.0 part is right and the 24-pin receptacle was over-spec.
@@ -584,20 +584,24 @@ SPI into unpowered TMC6460s, back-powering them through their I/O ESD diodes.
   and SMD-only USB-C receptacles tear their pads off. Switch to the USB4110 only if height
   above the board turns out as tight as it did for the RJ45 - it needs a PCB cutout.
 
-  **The footprint is deliberately still unset, because the symbol has to change first.**
-  J5 is currently `Connector:USB_C_Receptacle` (24-pin). It needs
-  `Connector:USB_C_Receptacle_USB2.0_16P`, then
-  `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal`. Assigning the
-  16-pin footprint to the 24-pin symbol would leave eight symbol pins with no pads.
+  **Done 2026-12-07. The reference is now `J9`, not `J5`** — the 24-pin symbol was deleted
+  and the replacement auto-annotated to the next free designator. All 17 pins re-wired and
+  verified: A1/A12/B1/B12 GND, A4/A9/B4/B9 VBUS, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, SH to
+  `Net-(J9-SHIELD)` with `R70`/`C106`/`H2` intact. Only the unconnected SuperSpeed and SBU
+  pins disappeared.
 
-  The swap is safe for connectivity - verified pin by pin. Every pin that is wired carries
-  the same number in both symbols (A1/A12/B1/B12 GND, A4/A9/B4/B9 VBUS, A5 CC1, B5 CC2,
-  A6/B6 D+, A7/B7 D-, SH), and in the 16P symbol the GND and VBUS duplicates are stacked as
-  hidden pins so all four power pads still connect. Only the unconnected SuperSpeed pins
-  disappear. Wires will detach on the swap, so this is a GUI job.
+  **Use KiCad's stock footprint and 3D model, not a SnapEDA download.** KiCad ships
+  `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` and a matching
+  STEP for this exact GCT part, citing the vendor drawing. The downloaded SnapEDA pair was
+  checked against it and the geometry agrees to the micron after a uniform 1.075 mm origin
+  shift — every signal pad, both shield tab pairs, both o0.65 NPTH. The stock one is better
+  on convention: pad names match the standard symbol (SnapEDA merges tied contacts into
+  `A1_B12`), one `SH` pad instead of four, `roundrect` pads, NPTH named `""`, and the SMD
+  pads carry F.Mask properly — SnapEDA omits F.Mask and substitutes 12 hand-drawn polys,
+  hard-coding mask expansion instead of following board rules.
 
   This still gates nothing about SW1 except access: rpiboot needs USB to a host, so however
-  J5 is made reachable through the enclosure decides whether SW1 must be reachable too.
+  J9 is made reachable through the enclosure decides whether SW1 must be reachable too.
 - **J1, J2, J3, J7** are **footprint patterns only, no orderable part** (decided
   2026-12-05). `in_bom` is set to `no` on all four and their part fields are cleared, so
   they drop out of a BOM export the way H1-H4, JP1 and TP3/4/6 already do. The footprints
@@ -721,7 +725,7 @@ on U7.
   Footprint Editor
 - TMC8100 symbol and footprint added to the project library; part not yet placed
 - Watchdog pet line buffered (U8) with R69 pull-up and D3/R11 heartbeat LED
-- VBUS connected end to end - J5's four USB-C VBUS pins now reach U13 pin 2 (TPS2121 IN2)
+- VBUS connected end to end - J5's four USB-C VBUS pins (J5 is now J9) reach U13 pin 2 (TPS2121 IN2)
   through C40/D7/R30. The board previously could not be powered over USB-C at all; only J4
   worked, and the USB-C VBUS pins fed nothing but R15, a 900k sense resistor into VBUS_DET
 - PGOOD_3V3 routed from U7 pin 3 to U11 pin 10 (PCA9538 IO7) — **later reversed**: U11 was

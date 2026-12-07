@@ -18,7 +18,7 @@ Each island is soft-bonded to signal GND through **1 MΩ ∥ 1 nF / 2 kV**:
 |---|---|---|---|
 | EtherCAT | `ECAT_MH` | `J18.3`, `J19.3` drains, `H3`, plus C104/C105 from the transformer centre taps | R63 ∥ C85 |
 | Ethernet | `Net-(C108-Pad2)` | `J10.SH1/SH2` shield tabs, `H4` | R71 ∥ C108 |
-| USB | `Net-(J5-SHIELD)` | `J5.SH` shell, `H2` | R70 ∥ C106 |
+| USB | `Net-(J9-SHIELD)` | `J9.SH` shell, `H2` | R70 ∥ C106 |
 | Power | `Net-(C109-Pad1)` | `H1` only — no shield at the power entry | R66 ∥ C109 |
 
 ## Why a soft bond and not just a chassis pad

@@ -10939,10 +10939,10 @@
 		)
 		(uuid "f4cea293-c26e-4b2f-9e66-a883f495c9d0")
 	)
-	(text_box "Fail-safe defaults while the expander is in reset (all outputs high-Z):\n  pull-down on CMC101_ENABLE -> drive disabled\n  pull-down on CMC101_RST_N  -> CMC101 supervisor held in reset\n  pull-down on CMC301_RST_N  -> CMC301 held in reset\n  pull-down on CMC101_FAN    -> fan off\nThe DNP pull-ups on the same four nets invert each default.\nWARNING - fitting the DNP pull-ups on CMC101_RST_N and CMC101_ENABLE\ntogether releases MR_N and asserts CTRL_EN at the same time. The TPS3852\nwatchdog has a start-up delay before its first timeout, so ENI can go high\nwith NO firmware running. Safe singly, not as a pair."
+	(text_box "Fail-safe defaults while the PCAL6416A is in reset (outputs high-Z):\n  CMC101_ENABLE low -> ENI low, drive disabled\n  CMC101_RST_N  low -> TPS3852 RESET low, TMC4671 held in reset\n  CMC301_RST_N  low -> CMC301 held in reset\n  CMC101_FAN    low -> fan off\nTwo independent paths disable the drive. The DNP pull-ups on the same\nnets invert each default and defeat one path each.\nWARNING - fit both the CMC101_RST_N and CMC101_ENABLE pull-ups and ENI\ncan go high with NO firmware running: the TPS3852 watchdog has a startup\ndelay before its first timeout. Safe singly, not as a pair."
 		(exclude_from_sim no)
 		(at 135.89 66.04 0)
-		(size 52.07 40.7516)
+		(size 52.07 36.83)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
